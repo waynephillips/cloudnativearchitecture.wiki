@@ -159,20 +159,3 @@ Underlying the microservices architecture is the rise of Docker and the containe
 ## Container Orchestration / Kubernetes
 ## Serverless Functions
 
-# DevOps
-## Continuous Delivery
-With the right infrastructure, the right tools to manage it, and the right team structure to bring it all together, the cumulative effect is that cloud-native releases become much more frequent—in fact, there aren’t any major releases. Every release affects a single service, or a couple of services at most. Because of this limited scope for every release, errors are easy to spot and fix. Rollback is easy with many tools capable of automatic rollbacks to the previous stable version when a new version fails. 
-Autonomous teams can ship updates to the services they own without being dependent on other teams. With multiple teams releasing updates to many services every day, the pace of deployment is blinding. The largest web companies deploy thousands of times a day. 
-## What are the tools and platforms we need to be using?
-### A New Cloud-Native Toolset 
-This fundamental change in infrastructure calls for a change in toolset as well. Legacy tools that were built to manage tasks across a few hardware servers can’t hold up under the complexity of microservices in the cloud. Simple things like latency optimization, root cause analysis of the backend and end-to-end monitoring can become complex in a distributed microservices app. The resource consumption of each service needs to be metered to ensure compromised services don’t affect other services, and to keep costs under control. 
-
-## What languages? JavaScript, Go? C#? Node.js?
-
-## API Management
-
-## CI/CD Automation Tools
-
-## Testing tools
-
-
