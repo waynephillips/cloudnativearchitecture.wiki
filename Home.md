@@ -32,14 +32,12 @@ TBD (overview of monoliths, difficulties in provisioning/configuring servers)
 MVP
 ### Continuous Delivery / DevOps
 Continuous Delivery, enabled by Agile product development practices, is about shipping small batches of software to production constantly, through automation. Continuous delivery makes the act of releasing dull and reliable, so organizations can deliver frequently, at less risk, and get feedback faster from end users.
-### Containers
-Containers offer both efficiency and speed compared with standard virtual machines (VMs). Using operating system (OS)-level virtualization, a single OS instance is dynamically divided among one or more isolated containers, each with a unique writable file system and resource quota. The low overhead of creating and destroying containers combined with the high packing density in a single VM makes containers an ideal compute vehicle for deploying individual microservices
-
-
-### Software Architecture Principles
-TBD (remind audience that just because we are developing or the cloud, the principles of good software design still apply. reinforce that OOP is still applicable for the cloud and that the knowledge developers gained in the past is most likely still valuable)
 ### Microservices
 Microservices is an architectural approach to developing an application as a collection of small services; each service implements business capabilities, runs in its own process and communicates via HTTP APIs or messaging. Each microservice can be deployed, upgraded, scaled, and restarted independent of other services in the application, typically as part of an automated system, enabling frequent updates to live applications without impacting end customers
+### Containers
+Containers offer both efficiency and speed compared with standard virtual machines (VMs). Using operating system (OS)-level virtualization, a single OS instance is dynamically divided among one or more isolated containers, each with a unique writable file system and resource quota. The low overhead of creating and destroying containers combined with the high packing density in a single VM makes containers an ideal compute vehicle for deploying individual microservices
+### Cloud Native Architecture Principles
+TBD (remind audience that just because we are developing or the cloud, the principles of good software design still apply. reinforce that OOP is still applicable for the cloud and that the knowledge developers gained in the past is most likely still valuable)
 
 
 # Software Architecture Principles
@@ -163,9 +161,10 @@ Underlying the microservices architecture is the rise of Docker and the containe
 
 # DevOps
 ## Continuous Delivery
-
+With the right infrastructure, the right tools to manage it, and the right team structure to bring it all together, the cumulative effect is that cloud-native releases become much more frequent—in fact, there aren’t any major releases. Every release affects a single service, or a couple of services at most. Because of this limited scope for every release, errors are easy to spot and fix. Rollback is easy with many tools capable of automatic rollbacks to the previous stable version when a new version fails. 
+Autonomous teams can ship updates to the services they own without being dependent on other teams. With multiple teams releasing updates to many services every day, the pace of deployment is blinding. The largest web companies deploy thousands of times a day. 
 ## What are the tools and platforms we need to be using?
-###A New Cloud-Native Toolset 
+### A New Cloud-Native Toolset 
 This fundamental change in infrastructure calls for a change in toolset as well. Legacy tools that were built to manage tasks across a few hardware servers can’t hold up under the complexity of microservices in the cloud. Simple things like latency optimization, root cause analysis of the backend and end-to-end monitoring can become complex in a distributed microservices app. The resource consumption of each service needs to be metered to ensure compromised services don’t affect other services, and to keep costs under control. 
 
 ## What languages? JavaScript, Go? C#? Node.js?
