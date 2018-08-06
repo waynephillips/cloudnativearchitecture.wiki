@@ -1,5 +1,8 @@
 List and Describe Design Patterns that are applicable to Cloud Native Architecture / Microservices
 
+# Design Patterns for Azure Applications
+[Design Patterns for Azure](https://docs.microsoft.com/en-us/azure/architecture/patterns/index?toc=/azure/architecture/guide/toc.json)
+
 # The Dependency Injection (DI) Design Pattern
 Inversion of Control (IOC) and Dependency Injection (DI) are used to remove dependencies of an application. This makes the system more decoupled and maintainable. Dependency Injection (DI) is a design pattern that demonstrates how to create loosely coupled classes. The Dependency Injection (DI) pattern uses a builder object to initialize objects and provide the required dependencies to the object, meaning that it allows developers to "inject" a dependency from outside the class. There are four ways of achieving the Dependency Injection.
 
