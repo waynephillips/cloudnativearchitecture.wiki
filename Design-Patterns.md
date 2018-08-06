@@ -3,6 +3,7 @@ List and Describe Design Patterns that are applicable to Cloud Native Architectu
 # The Dependency Injection (DI) Design Pattern
 Inversion of Control (IOC) and Dependency Injection (DI) are used to remove dependencies of an application. This makes the system more decoupled and maintainable. Dependency Injection (DI) is a design pattern that demonstrates how to create loosely coupled classes. The Dependency Injection (DI) pattern uses a builder object to initialize objects and provide the required dependencies to the object, meaning that it allows developers to "inject" a dependency from outside the class. There are four ways of achieving the Dependency Injection.
 
+![Types of Dependency Injection](https://ChicagoDMC/CloudNativeArchitecture/images/Typesofdependencyinjection)
 
 **Inversion of Control** is a generic term. Rather than having the application call the methods in a framework, the framework calls implementations provided by the application. Dependency Injection is a form of Inversion of control, where implementations are passed into an object through constructors/setters/service lookups, which the object will 'depend' on to behave correctly. Dependency Injection frameworks are designed to make use of DI and can define interfaces to make it easy to pass in the implementations.
 
