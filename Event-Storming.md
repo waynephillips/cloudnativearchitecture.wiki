@@ -29,27 +29,34 @@ Below an overview of all the possible the workshop steps, so far:
 A better quality image could be seen here
 
 Putting everything together is a lot of stuff. Just keep in mind that the goal of the workshop is to learn as much as possible in the shorts possible time. We invited key people to the workshop, and we don’t want to waste their time.
+
 So, when it comes to these bonus goals, be ready to use time in the most efficient way: you get a valuable hint, just sketch it and place the corresponding sticky in the hotspot. Don’t drive the discussion towards model completeness: the model is going to be huge, completing it might be of little value, or even sound scary for some participants.
+
 Embracing incompleteness will make the workshop less boring and more fruitful.
 As you noticed, there isn’t a single format for the workshop. In fact, the first steps are more or less the same, but the format may vary according to the roles of the participants, and the project scope.
-Minimal Scope
-I’ve found the results really valuable even when stopping with Domain Events, i.e. we did an EventStorming session in my company exploring the business flow of training classes we are running. Participants were not developers, so the goal was simply understanding the system by asking the right questions. And we did it in a couple of hours. At the end of the workshop, every new hire had a clear idea of what our company was supposed to do.
+
+### Minimal Scope
+
+The results can be really valuable even when stopping with Domain Events, i.e. we did an EventStorming session in my company exploring the business flow of training classes we are running. Participants were not developers, so the goal was simply understanding the system by asking the right questions. And we did it in a couple of hours. At the end of the workshop, every new hire had a clear idea of what our company was supposed to do.
 
 
 When exploring for software development the result is even more powerful. Aggregates, Commands and Domain Events, all map pretty well into software artefacts. You might run the workshop to grasp the big picture really quickly and to provide a physical space where discussion around the flow happen.
+
+### Turning the model into code
 DDD practitioners like this approach not only because it’s fun but also because the resulting model is a lot closer to what they need: this ain’t no data model. The resulting model is fully behavioural: there is no underlying data model that constraints the implementation against its very nature. If you’re oriented towards Command-Query Responsibility Segregation chances are that after trying the workshop you’ll be experiencing the urgency of offering me a beer.
 
 You can also start coding almost immediately and validate the result of your exploration in code in a very short time. This is what most productive teams do, and the combination of discussion-based discovery with a Domain-Driven oriented implementation can deliver massive improvements.
 
-You’ll be basically implementing the right thing faster.
-How do I start doing EventStorming?
+You’ll be basically implementing the right thing 
 
-Running an experiment isn’t that difficult. All you need is: 
-You might want to prototype the execution in a sandbox (some User Groups are perfect for that, they love experiments) before involving your Darth Vader-like boss. You might also want to join the growing community of practitioners and experimenters.
-Or you might want to hire a facilitator, for a day or two, to run the workshop in your company, while providing guidance about the workshop itself and the further possible steps.
-What’s next…
-
-While practicing and experimenting with EventStorming, I realised that I’ve stumbled upon something bigger. I tried to tell the story of what happened in the past month in this presentation. I called Model Storming the more general approach I am now applying, with EventStorming being just the most notable implementation. 
-More about it will come soon. This stuff is too cool to keep it only for myself! ;-)
+### HOW DO I START DOING EVENTSTORMING?
+* Running an experiment isn’t that difficult. All you need is:
+* a suitable room, quiet and large enough to contain the modelling surface
+* a writable surface
+* a LOT of sticky notes, in different flavours (the basic set is pale yellow rectangular stickies, plus orange, blue, and purple squared ones);
+* working markers, ideally one per participants plus backup;
+* some masking tape, just in case;
+* the right people.
+* a facilitator.
 
 Reference: http://ziobrando.blogspot.com/2013/11/introducing-event-storming.html
