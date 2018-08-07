@@ -24,6 +24,7 @@ However, you might also have entities that have a different shape but share the 
 
 A similar approach is illustrated in the figure below.
 
+![Decomposing a Data Model](https://github.com/ChicagoDMC/CloudNativeArchitecture/blob/master/images/decomposedatamodel.png)
 Figure. Decomposing traditional data models into multiple domain models
 
 You can see how the user is present in the Conferences Management microservice model as the User entity and is also present in the form of the Buyer entity in the Pricing microservice, with alternate attributes or details about the user when it is actually a buyer. Each microservice or BC might not need all the data related to a User entity, just part of it, depending on the problem to solve or the context. For instance, in the Pricing microservice model, you do not need the address or the ID of the user, just ID (as identity) and Status, which will have an impact on discounts when pricing the seats per buyer.
