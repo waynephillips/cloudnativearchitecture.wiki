@@ -3,6 +3,8 @@ List and Describe Design Patterns that are applicable to Cloud Native Architectu
 # Design Patterns for Azure Applications
 [Design Patterns for Azure](https://docs.microsoft.com/en-us/azure/architecture/patterns/index?toc=/azure/architecture/guide/toc.json)
 
+[Interactive Cloud Design Patterns](http://azureinteractives.azurewebsites.net/CloudDesignPatterns/default.html)
+
 # Microservices Design Pattern
 [Microservices](https://docs.microsoft.com/en-us/azure/architecture/guide/architecture-styles/microservices)
 # The Dependency Injection (DI) Design Pattern
