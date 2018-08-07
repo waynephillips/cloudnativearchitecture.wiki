@@ -60,3 +60,6 @@ You’ll be basically implementing the right thing
 * a facilitator.
 
 Reference: http://ziobrando.blogspot.com/2013/11/introducing-event-storming.html
+
+Additional Help:
+[Modelling Event Driven Systems with Event Storming](https://blog.redelastic.com/corporate-arts-crafts-modelling-reactive-systems-with-event-storming-73c6236f5dd7)
