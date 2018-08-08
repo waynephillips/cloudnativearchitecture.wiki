@@ -7,6 +7,10 @@ Cloud Native provides organizations with the capability to rapidly develop and d
 * Resiliency – The ability for a system to gracefully handle and recover from failures   
 * Scale – A system with scalability is one that can handle increases in load without impact of performance 
 
+**Integration of Design Patterns and Agile Development**
+
+In the early phases of the lifecycle, project teams can incorporate thinking from a pattern perspective for better downstream outcomes and each Agile phase should consider the use of architectural patterns. The piece of the puzzle many teams miss is that it’s not only important to think about pattern choices in the beginning, but also to carry them through the entire Agile methodology in every phase. Incorporating patterns in the requirements phase leads to better scalability (GateKeeper and Static Content Hosting), including pattern choices in code (Indexed Tables, Materialized view and Priority Queue), and pattern alignment with rapid deployment via automation. 
+
 # Design Patterns for Azure Applications
 [Design Patterns for Azure](https://docs.microsoft.com/en-us/azure/architecture/patterns/index?toc=/azure/architecture/guide/toc.json)
 
