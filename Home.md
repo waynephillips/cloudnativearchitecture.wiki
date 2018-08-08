@@ -57,4 +57,4 @@ Architecture is the process by which we make software engineering decisions that
 * Architectural decision making can enhance or detract from our ability to practice Continuous Delivery
 * Architectural decision making can exploit or waste the characteristics of Cloud Infrastructure
 
-Adherence to sound architecture principles will help improve our ability to successful
+Adherence to sound architecture principles will help improve our ability to successful.
