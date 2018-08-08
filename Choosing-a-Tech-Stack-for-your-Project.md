@@ -55,9 +55,12 @@ Do you always have access to the data? Is it always possible to export your data
 ## 8. How does it feel?
 Have your developers look into the technology, or do so yourself. What are your first impressions? Have a little pilot setup, try out existing demo projects, or (if possible) have a little test project. If you go with granular services, you can build a new little service with a given technology and see how it works.
 
-There are also real-world applications which can give you a better understanding of the differences. TodoMVC is a great project — a simple Todo app is realized with different Javascript frameworks, and you can check out the source code architecture. There are all kinds of examples, and you can compare Angular with React or Vue with Ember.
-The awesome RealWorld project goes even further: it’s a Medium-like full-stack-application utilizing either Django or node.js for the back-end and Angular or React for the front-end. You can read an introductory article about it by Eric Simons.
+There are also real-world applications which can give you a better understanding of the differences. [TodoMVC](http://todomvc.com/)is a great project — a simple Todo app is realized with different Javascript frameworks, and you can check out the source code architecture. There are all kinds of examples, and you can compare Angular with React or Vue with Ember.
+The awesome [Realworld](https://github.com/gothinkster/realworld) project goes even further: it’s a Medium-like full-stack-application utilizing either Django or node.js for the back-end and Angular or React for the front-end. 
+
 ## 9. Get started
-If you are a small startup, getting to market is more important than having the perfect tech. Focus on your business and marketing rather than having all the technology pre-optimization necessary to handle the amount of users Facebook has. You probably won’t have all the required knowledge at an early stage, but you can fine-tune and optimize things or change tech stacks as you grow (and have the requisite budget).
-As an enterprise, things can be different. The decision will mostly be political anyway — people in your company need to be okay with your decision. The management (and hopefully the in-house / prospective developers) are probably the most important stakeholders to have on board.
+For the DMC, getting the product in the hand of the end-users is more important than having the perfect tech. Focus on the business needs rather than having all the technology pre-optimization necessary to handle the amount of users Facebook has. You probably won’t have all the required knowledge at an early stage, but you can fine-tune and optimize things or change tech stacks as your project needs grow or adoption rises. 
+
+As an enterprise, things can be different. People in our company need to be okay with the decision. The leadership within the DMC are probably the most important stakeholders to have on board.
+
 It’s important to keep in mind that quality is a matter of doing things properly. Technology isn’t the only thing that matters: you need the right design, the right requirements, the right testing procedures, and so on. The most important thing is making sure that you don’t limit yourself in terms of scale or migrating to a different technology in the future.
