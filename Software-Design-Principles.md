@@ -1,7 +1,11 @@
 ## SOLID Principles
 The SOLID principles are not rules. They are not laws. They are not perfect truths. These are statements on the order of *‘An apple a day keeps the doctor away.’* This is a good principle, it is good advice, but it’s not a pure truth, nor is it a rule.
 ### Single Responsibility Principle
-Classes are one of the most fundamental building blocks of modern application development and the foundation of [object-oriented design (OOD)](https://en.wikipedia.org/wiki/Object-oriented_design). Classes consist of both state, exposed through fields and properties, and logic, exposed through methods. Applications that adhere to the single responsibility principle consist of many small classes, each of which have only one responsibility or reason to change, that are used collectively to build higher-level features. Having more, smaller, focused classes makes applications easier to maintain and test.
+The Single Responsibility Principle states that a class should do one thing and one thing only. When a class does too many things, it becomes harder to maintain and evolve over time.
+This applies equally well to microservices. 
+If you have multiple teams working on the same microservice for different reasons, that may be a sign that the microservice is too big and responsible for too many things.
+If there are multiple reasons to change, the service should probably be broken into multiple services.
+
 ### Open/Closed Principle
 This is a shorthand way of saying that a class should be extensible, but you can’t modify the original or override it’s behavior. This is, in many ways, the essence of encapsulation. There’s a black box that has well defined extension points, but you can’t change what’s in the box.
 For a microservice, this usually means that you can only “extend” it by interacting with its public APIs. This might mean writing an aggregation or wrapper microservice. This wrapper service may perform some logic before delegating to the original service or it may listen for events from the original and keep another data store in sync.
