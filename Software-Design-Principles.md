@@ -27,6 +27,10 @@ Instead, create narrowly targeted interfaces, each defined with the client’s n
 The main idea is that objects should depend on abstractions, and not low level implementations. These abstractions are injected, not created by the class that needs them.
 Most microservice architectures rely heavily on a service discovery framework. Such a system allows services to find and call each other without having to hard-code a lot of configuration. If service A needs to call service B, it asks the service discovery framework to route the request accordingly. The service discovery framework has essentially injected the dependency on service B into service A.
 
+### SOLID Conclusion
+Good design principles work, regardless of the language or specific system to which they’re applied. Hopefully you no see that the SOLID principles apply equally well to object relationships or microservices.
+The next time you run into difficulty figuring out how to design a particular microservice, take a step back. Think about the concepts you’ve learned for object oriented design and how they might apply to your microservice. I think you’ll find that they translate pretty well. 
+
 ## KISS
 “Keep It Simple, Stupid!” – I would add some extra exclamation marks (!!!!) to try to keep this in your mind. The simpler your code is, the simpler it will be to maintain it in the future, and of course, if other people see it, they will thank you for that.
 The KISS principle was coined by Kelly Johnson, and it states that most systems work best if they are kept simple rather than making them complex; therefore simplicity should be a key goal in design and unnecessary complexity should be avoided. 
