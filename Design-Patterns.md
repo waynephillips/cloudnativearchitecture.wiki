@@ -1,4 +1,4 @@
-List and Describe Design Patterns that are applicable to Cloud Native Architecture / Microservices
+The use of design patterns enables application architects to design applications for their intended resiliency and scale requirements. In addition, design patterns can play a critical role in accelerating delivery cycles for software.
 
 # Design Patterns for Azure Applications
 [Design Patterns for Azure](https://docs.microsoft.com/en-us/azure/architecture/patterns/index?toc=/azure/architecture/guide/toc.json)
