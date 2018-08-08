@@ -52,6 +52,9 @@ Microservices is an architectural approach to developing an application as a col
 ### Containers
 Containers offer both efficiency and speed compared with standard virtual machines (VMs). Using operating system (OS)-level virtualization, a single OS instance is dynamically divided among one or more isolated containers, each with a unique writable file system and resource quota. The low overhead of creating and destroying containers combined with the high packing density in a single VM makes containers an ideal compute vehicle for deploying individual microservices
 ### Cloud Native Architecture Principles
-TBD (remind audience that just because we are developing or the cloud, the principles of good software design still apply. reinforce that OOP is still applicable for the cloud and that the knowledge developers gained in the past is most likely still valuable)
+Architecture is the process by which we make software engineering decisions that have system-wide impact and are often expensive to reverse. Our architectural decision making directly impacts our success or failure. We can express that impact three ways:
+* Architectural decision making can enhance or detract from our ability to practice DevOps
+* Architectural decision making can enhance or detract from our ability to practice Continuous Delivery
+* Architectural decision making can exploit or waste the characteristics of Cloud Infrastructure
 
-
+Adherence to sound architecture principles will help improve our ability to successful
