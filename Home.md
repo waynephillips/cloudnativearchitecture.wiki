@@ -44,7 +44,11 @@ How do we predict how to keep applications from failing? We don't; we expect fai
 
 ## What is essential in terms of capabilities and practices?
 ### Agile
-MVP
+In the software development world they used to develop everything using a technique called, “Waterfall Development.”  That means, they have lots of meetings, figure out every little bit, every part of the software, all the different things, and then they go off for a year and build this giant software package.
+
+The problem is, by the time you’ve built something, it’s been a year later – and the whole thing is done, so if you need to make a fix, it’s a lot harder.
+
+Where as the MVP model (associated with SCRUM and Agile development) is the Minimum Viable Product.
 ### Continuous Delivery / DevOps
 Continuous Delivery, enabled by Agile product development practices, is about shipping small batches of software to production constantly, through automation. Continuous delivery makes the act of releasing dull and reliable, so organizations can deliver frequently, at less risk, and get feedback faster from end users.
 ### Microservices
