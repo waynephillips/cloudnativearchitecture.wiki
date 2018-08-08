@@ -3,7 +3,6 @@
 
 [More about MASA](http://www.think-progress.com/blog/tech-trends/what-is-masa-and-how-can-it-give-your-business-a-disruptive-edge/)
 
-## Multi-cloud architecture
 ### Mesh app and service architecture (MASA)
 - MASA is a new architectural model introduced by Gartner which stands for Mesh app and service architecture. It reflects what has emerged over the last five years, as organizations have experimented several digital projects.
 - In the race to digital transformation, MASA focuses on enabling rich, fluid and dynamic connections of people, processes, services, content, devices and things. It enables the digital business technology platform within organizations. 
