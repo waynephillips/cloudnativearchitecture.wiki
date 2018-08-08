@@ -6,7 +6,9 @@ Classes are one of the most fundamental building blocks of modern application de
 When a developer makes a change to an existing codebase, there’s always a risk of introducing new bugs. This isn’t a criticism of the developer’s abilities but merely a reality of software development. As an application continues to grow, the possibility of inadvertently introducing unexpected behavior increases with even the most minor change. The open/closed principle attempts to mitigate this side effect by favoring extension of existing software entities over modification. This principle encourages developers to treat extensibility as a first-class citizen and isolate areas of probable change when writing code. When combined with judicious test coverage and continuous integration, the open/closed principle can significantly increase overall application stability and enable shorter release cycles by reducing the need for extensive regression testing. 
 The goal of the open/closed principle is not to prevent changes completely but to limit them by emphasizing the importance of extensibility.
 ### Liskov Substitution Principle
-TODO: Write Paragraph on how it applies to cloud native and microservices
+The main idea here is that subclasses maintain the correctness of the contract defined by the parent class. This means that subclasses shouldn’t override a method that does one thing to do something completely different. Code that uses the superclass should be able to use the subclass and not know the difference.
+Microservices don’t really have the notion of inheritance, but the idea is still applicable here. If I decide to completely replace the implementation of a service, the API should be maintained. That is, other applications shouldn’t know or care that the service has been written or rewritten in Java, Node.js or C#. One implementation can be transparently substituted for the other.
+
 ### Interface Segregation Principle
 TODO: Write Paragraph on how it applies to cloud native and microservices
 ### Dependency Inversion Principle
