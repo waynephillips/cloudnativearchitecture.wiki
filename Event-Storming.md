@@ -62,8 +62,11 @@ You’ll be basically implementing the right thing
 Reference: http://ziobrando.blogspot.com/2013/11/introducing-event-storming.html
 
 Additional Help:
-[Modelling Event Driven Systems with Event Storming](https://blog.redelastic.com/corporate-arts-crafts-modelling-reactive-systems-with-event-storming-73c6236f5dd7)
 
-[Event Storming for Rapid Learning](https://keyholesoftware.com/2017/08/07/event-storming-for-rapid-domain-learning/)
+* [Modelling Event Driven Systems with Event Storming](https://blog.redelastic.com/corporate-arts-crafts-modelling-reactive-systems-with-event-storming-73c6236f5dd7)
 
-[Domain Driven Design with Event Storming](https://techbeacon.com/introduction-event-storming-easy-way-achieve-domain-driven-design)
+* [Event Storming for Rapid Learning](https://keyholesoftware.com/2017/08/07/event-storming-for-rapid-domain-learning/)
+
+* [Domain Driven Design with Event Storming](https://techbeacon.com/introduction-event-storming-easy-way-achieve-domain-driven-design)
+
+* [Event Storming Cheat Sheet](https://github.com/wwerner/event-storming-cheatsheet)
