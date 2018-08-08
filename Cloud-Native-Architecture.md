@@ -12,11 +12,11 @@ There are a lot of challenges we could face when designing and developing Cloud 
 Heroku developed the Twelve-Factor App, which is essentially a manifesto describing the rules and guidelines that need to be followed to build a Cloud Native application. These factors serve as an excellent introduction to the discipline of building and deploying applications in the cloud. 
 The Twelve-Factor App describes 12 design principles that are used in Cloud Native application architectures. We will see a brief summary of these principles here. To see more, visit the 12factor.net site.
 The 12-factor app methodology addresses the following challenges: 
-• How can you get to fail faster? 
-• How can you get everything you need ready so then, at a push of a button, you and your team can get your work done? 
-• How do you take that code and then through process make it available for production? 
-• And then how can you automate that process with continuous integration, continuous deployment, and even sometimes continuous delivery? 
-• How do you get people to change methodology? What are the processes that they need to define to do the work?
+* How can you get to fail faster? 
+* How can you get everything you need ready so then, at a push of a button, you and your team can get your work done? 
+* How do you take that code and then through process make it available for production? 
+* And then how can you automate that process with continuous integration, continuous deployment, and even sometimes continuous delivery? 
+* How do you get people to change methodology? What are the processes that they need to define to do the work?
 
 ### What are the 12 factors
 - Factor 1: Codebase
