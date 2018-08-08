@@ -8,3 +8,5 @@
 [SOLID Microservices](https://www.pluralsight.com/guides/solid-design-microservices)
 
 [Service Mesh vs API Gateway](https://medium.com/microservices-in-practice/service-mesh-vs-api-gateway-a6d814b9bf56)
+
+[Modern Low Code Platforms](https://www.infoworld.com/article/3287146/application-development/4-essential-features-of-modern-low-code-development-platforms.html)
