@@ -68,4 +68,7 @@ For the DMC, getting the product in the hand of the end-users is more important 
 
 As an enterprise, things can be different. People in our company need to be okay with the decision. The leadership within the DMC are probably the most important stakeholders to have on board.
 
+Leverage the DMC Solution Architecture Canvas to help evaluate your decision.
+
 It’s important to keep in mind that quality is a matter of doing things properly. Technology isn’t the only thing that matters: you need the right design, the right requirements, the right testing procedures, and so on. The most important thing is making sure that you don’t limit yourself in terms of scale or migrating to a different technology in the future.
+
