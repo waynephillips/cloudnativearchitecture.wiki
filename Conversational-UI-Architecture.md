@@ -19,8 +19,9 @@ Despite, there are limitations in place assuring that the model should not chang
 
 ## How Chatbots actually work?
 The chatbots work by adopting 3 classification methods:
-Pattern Matchers:
+**Pattern Matchers**:
 Bots use pattern matching to classify the text and produce a suitable response for the customers. A standard structure of these patterns is “Artificial Intelligence Markup Language” (AIML).
+
 A simple pattern matching example:
 
 The machine then gives and output:
@@ -30,9 +31,12 @@ Human: Do you know who Abraham Lincoln is?
 Robot: Abraham Lincoln was the US President during American civil war.
 
 Chatbot knows the answer only because his or her name is in the associated pattern. Similarly, chatbots respond to anything relating it to the associated patterns. But it can not go beyond the associated pattern. To take it to an advanced level algorithms can help.
-Algorithms
+
+## Algorithms
 For each kind of question, a unique pattern must be available in the database to provide a suitable response. With lots of combination on patterns, it creates a hierarchical structure. We use algorithms to reduce the classifiers and generate the more manageable structure. Computer scientists call it a “Reductionist” approach- in order to give a simplified solution, it reduces the problem.
+
 Multinational Naive Bayes is the classic algorithm for text classification and NLP. For an instance, let’s assume a set of sentences are given which are belonging to a particular class. With new input sentence, each word is counted for its occurrence and is accounted for its commonality and each class is assigned a score. The highest scored class is the most likely to be associated with the input sentence.
+
 For example Sample Training set
 
 class: greeting  
@@ -66,15 +70,18 @@ There are multiple variations in neural networks, algorithms as well as patterns
 
 ## NLU (Natural Language Understanding)
 It has 3 specific concepts like:
-Entities: Entity basically represents a concept in your Chatbot. It might be a payment system in your Ecommerce Chatbot.
-Intents: It is basically the action chatbot should perform when the user say something. For instance, intent can trigger same thing if user types “I want to order a red pair of shoes”, “Do you have red shoes? I want to order them” or “Show me some red pair of shoes”, all of these user’s text show trigger single command giving users options for Red pair of shoes.
-Context: When a NLU algorithm analyzes a sentence, it does not have the history of the user conversation. It means that if it receives the answer to a question it has just asked, it will not remember the question. For differentiating the phases during the chat conversation, it’s state should be stored. It can either be flags like “Ordering Pizza” or parameters like “Restaurant: ‘Dominos’”. With context, you can easily relate intents with no need to know what was the previous question.
-NLP (Natural Language Processing)
+* **Entities**: Entity basically represents a concept in your Chatbot. It might be a payment system in your Ecommerce Chatbot.
+* **Intents**: It is basically the action chatbot should perform when the user say something. For instance, intent can trigger same thing if user types “I want to order a red pair of shoes”, “Do you have red shoes? I want to order them” or “Show me some red pair of shoes”, all of these user’s text show trigger single command giving users options for Red pair of shoes.
+* **Context**: When a NLU algorithm analyzes a sentence, it does not have the history of the user conversation. It means that if it receives the answer to a question it has just asked, it will not remember the question. For differentiating the phases during the chat conversation, it’s state should be stored. It can either be flags like “Ordering Pizza” or parameters like “Restaurant: ‘Dominos’”. With context, you can easily relate intents with no need to know what was the previous question.
+
+## NLP (Natural Language Processing)
 Natural Language processing (NLP) Chatbot takes some combination of steps to convert the customer’s text or speech into structured data that is used to select the related answer. Some of the Natural Language Processing steps are:
-Sentiment Analysis: Tries to learn if the user is having a good experience or if the after some point the chat should be forwarded to the human.
-Tokenization: The NLP divides a string of words into pieces or tokens that are linguistically symbolic or are differently useful for the application.
-Named Entity Recognition: The chatbot program model looks for categories of words, like the name of the product, the user’s name or address, whichever data is required.
-Normalization: The Chatbot program model processes the text in an effort to find common spelling mistakes or typographical errors that might the user intent to convey. This gives more human like effect of the Chatbot to the users.
-Dependency Parsing: The Chatbot looks for the objects and subjects- verbs, nouns and common phrases in the user’s text to find dependent and related phrases that users might be trying to convey.
+* **Sentiment Analysis:** Tries to learn if the user is having a good experience or if the after some point the chat should be forwarded to the human.
+* **Tokenization:** The NLP divides a string of words into pieces or tokens that are linguistically symbolic or are differently useful for the application.
+* **Named Entity Recognition:** The chatbot program model looks for categories of words, like the name of the product, the user’s name or address, whichever data is required.
+* **Normalization:** The Chatbot program model processes the text in an effort to find common spelling mistakes or typographical errors that might the user intent to convey. This gives more human like effect of the Chatbot to the users.
+* **Dependency Parsing:** The Chatbot looks for the objects and subjects- verbs, nouns and common phrases in the user’s text to find dependent and related phrases that users might be trying to convey.
+
 Like most of the Applications, the Chatbot is also connected to the Database. The knowledge base or the database of information is used to feed the chatbot with the information needed to give a suitable response to the user. Data of user’s activities and whether or not your chatbot was able to match their questions, is captured in the data store. NLP translates human language into information with a combination of patterns and text that can be mapped in the real time to find applicable responses.
+
 There are NLP services and applications programming interfaces that are used to build the chatbots and make it possible for all type of businesses, small. Medium and large scale. The main point here is that Smart Bots have the potential to help increase your customer base by improving the customer support services and as a result boosts the sales as well as profits. They are an opportunity for many small and mid-sized companies to reach a huge customer base.
