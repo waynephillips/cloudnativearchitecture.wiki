@@ -24,6 +24,7 @@ Bots use pattern matching to classify the text and produce a suitable response f
 
 A simple pattern matching example:
 
+
 The machine then gives and output:
 
 Human: Do you know who Abraham Lincoln is?
