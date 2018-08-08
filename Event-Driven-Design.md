@@ -40,6 +40,8 @@ One design principle to consider when using a hybrid approach is to keep the mai
 
 The **first hybrid pattern** uses reactive between services and orchestration within a service. In this example, Services A, B, and C are reactive to one another. Service A consumes an event that triggers it to orchestrate calls to additional Services D, E, and F. Those additional service calls could be asynchronous or synchronous. Service A then produces an event with the result from those three service calls.
 
+![Hybrid pattern](https://github.com/ChicagoDMC/CloudNativeArchitecture/blob/master/images/hybridorchestration.jpg)
+
 **Benefits**
 * The services are decoupled (but not the services within Service A).
 * Asynchronous processing is enabled by leveraging events between services.
@@ -51,6 +53,7 @@ The **first hybrid pattern** uses reactive between services and orchestration wi
 
 The **second hybrid pattern** uses reactive between services and a coordinator to drive the flow. In this example, the coordinator is like a reactive orchestrator. It uses the concepts of commands and events — commands being things that need to be done, and events being things that have been done. The coordinator produces commands to the event stream and the respective microservices that are preprogrammed for the commands consume the command, perform some processing, and then produce events to the event stream. In this example, services A and C kick off at the same time. The coordinator consumes events from the event stream and reacts to the events it cares about as necessary.
 
+![pattern 2](https://github.com/ChicagoDMC/CloudNativeArchitecture/blob/master/images/reactivecoordinator.jpg)
 **Benefits**
 * The services are decoupled (but there is a degree of coupling between the services and the coordinator).
 * Asynchronous processing is enabled by leveraging events between services.
