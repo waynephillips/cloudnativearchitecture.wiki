@@ -48,11 +48,13 @@ Is the technology easy to learn? An easy language can help you find and train ju
 ## 7. Will you be flexible enough?
 ### Service granularity
 Things are changing much more quickly than they were 20 years ago. For a long time, people worked primarily on desktop computers and with Windows. This will probably not be the case in another 10 years. Your chosen technology will probably stay with you for 5 to 10 years: this is a long time, and you can’t be sure how things will evolve. That’s why you need to be prepared to change technologies when the need arises.
-Think granular, think in little packages, and think in separation of concerns. You should separate services, back-ends and front-ends into smaller applications and micro-services. You should be able to easily swap out technologies when the existing ones don’t work for you anymore. Check out concepts like service-orientated architecture (SOA) and domain-driven design (DDD).
+
+Think granular, think in little packages, and think in separation of concerns. You should separate services, back-ends and front-ends into smaller applications and micro-services. You should be able to easily swap out technologies when the existing ones don’t work for you anymore. Check out concepts like microservices and domain-driven design (DDD).
 ### Can you bail? Will it scale?
 Do you always have access to the data? Is it always possible to export your data if you need to change technologies? Does the technology have an API to allow flexibility on the other end? Maybe you want to open your application for your clients or customers, or you want to build mobile apps, desktop apps or other systems on top of the chosen technology.
 ## 8. How does it feel?
-Have your developers look into the technology, or do so yourself. What are your first impressions? Have a little pilot setup, try out existing boilerplates, or (if possible) have a little test project. If you go with granular services, you can build a new little service with a given technology and see how it works.
+Have your developers look into the technology, or do so yourself. What are your first impressions? Have a little pilot setup, try out existing demo projects, or (if possible) have a little test project. If you go with granular services, you can build a new little service with a given technology and see how it works.
+
 There are also real-world applications which can give you a better understanding of the differences. TodoMVC is a great project — a simple Todo app is realized with different Javascript frameworks, and you can check out the source code architecture. There are all kinds of examples, and you can compare Angular with React or Vue with Ember.
 The awesome RealWorld project goes even further: it’s a Medium-like full-stack-application utilizing either Django or node.js for the back-end and Angular or React for the front-end. You can read an introductory article about it by Eric Simons.
 ## 9. Get started
