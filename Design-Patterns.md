@@ -1,5 +1,12 @@
 The use of design patterns enables application architects to design applications for their intended resiliency and scale requirements. In addition, design patterns can play a critical role in accelerating delivery cycles for software.
 
+For the past few years the trend has been Cloud First –  this is now changing. Cloud First has evolved from migration of applications to becoming Cloud Native.  
+
+Cloud Native provides organizations with the capability to rapidly develop and deploy software that adapts to changing operational conditions automatically. The skilled use of patterns in application architecture is necessary to accomplish speed, resiliency, and scale for applications.  
+* Speed – Narrowly focused services are at the core of design patterns, which are the building blocks of applications and critical to rapid application deployment   
+* Resiliency – The ability for a system to gracefully handle and recover from failures   
+* Scale – A system with scalability is one that can handle increases in load without impact of performance 
+
 # Design Patterns for Azure Applications
 [Design Patterns for Azure](https://docs.microsoft.com/en-us/azure/architecture/patterns/index?toc=/azure/architecture/guide/toc.json)
 
