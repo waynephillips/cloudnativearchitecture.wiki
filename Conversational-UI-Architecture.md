@@ -24,6 +24,7 @@ Bots use pattern matching to classify the text and produce a suitable response f
 
 A simple pattern matching example:
 
+![pattern matching example](https://github.com/ChicagoDMC/CloudNativeArchitecture/blob/master/images/codingchatbot.png)
 
 The machine then gives and output:
 
