@@ -90,6 +90,9 @@ Like most of the Applications, the Chatbot is also connected to the Database. Th
 
 There are NLP services and applications programming interfaces that are used to build the chatbots and make it possible for all type of businesses, small. Medium and large scale. The main point here is that Smart Bots have the potential to help increase your customer base by improving the customer support services and as a result boosts the sales as well as profits. They are an opportunity for many small and mid-sized companies to reach a huge customer base.
 
+## Pulling it all together
+
+![chatbot architecture diagram](https://github.com/ChicagoDMC/CloudNativeArchitecture/blob/master/images/chatbotarchitecturediagram.png)
 
 References:
 https://towardsdatascience.com/architecture-overview-of-a-conversational-ai-chat-bot-4ef3dfefd52e
