@@ -50,9 +50,9 @@ The problem is, by the time you’ve built something, it’s been a year later �
 
 Agile software development is a set of methods that result in fast and frequent delivery of value to your customers. It promotes well planned, small iterations by highly collaborative cross-functional teams. Agile methodologies provide an alternative to the sequential development and long release cycles traditionally associated with waterfall.
 
-Where as the MVP model (associated with SCRUM and Agile development) is the Minimum Viable Product.
 ### Continuous Delivery / DevOps
 Continuous Delivery, enabled by Agile product development practices, is about shipping small batches of software to production constantly, through automation. Continuous delivery makes the act of releasing dull and reliable, so organizations can deliver frequently, at less risk, and get feedback faster from end users.
+
 ### Microservices
 Microservices is an architectural approach to developing an application as a collection of small services; each service implements business capabilities, runs in its own process and communicates via HTTP APIs or messaging. Each microservice can be deployed, upgraded, scaled, and restarted independent of other services in the application, typically as part of an automated system, enabling frequent updates to live applications without impacting end customers
 ### Containers
