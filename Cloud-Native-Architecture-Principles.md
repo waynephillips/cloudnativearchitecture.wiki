@@ -46,6 +46,7 @@ Your app only worries about creating a sort of event stream. Then, depending on 
 - Factor 12: Admin Processes
 Your admin tools ship with the product. For example, do not go messing with the database. Instead, use the tooling you built alongside your app to go and check the database. This also means that the privileges are the same across your system — no more special cases that put your security at risk.
 
+Reference: [12 factor apps in plain english](http://www.clearlytech.com/2014/01/04/12-factor-apps-plain-english/)
 ## Mesh app and service architecture (MASA)
 [What is MASA?](https://apifriends.com/2017/06/05/what-is-masa/)
 
