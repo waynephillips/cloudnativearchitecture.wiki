@@ -35,8 +35,11 @@ Let me explain why anyone should care about creating apps "this way" vs "past ap
 
 Instead of trying to "get better at predicting the future", we want to build a *system* that "gets better at responding to change and unpredictability".  This system is made up of *people* and is delivered through technology.
  
+
 How do we predict what customers want? We don't; we run cheap experiments as quickly as we can by putting ideas/products/services in front of customers and measuring its impact.  
+
 How do we predict the best way to architect a system? We don't; we experiment within our organization and determine what fits best for its employees/capabilities/expectations by observation.  
+
 How do we predict how to keep applications from failing? We don't; we expect failure and architect for observability so we can quickly triage failures, restore service and leverage chaos testing to continuously prove this, and on and on. 
 
 ## What is essential in terms of capabilities and practices?
