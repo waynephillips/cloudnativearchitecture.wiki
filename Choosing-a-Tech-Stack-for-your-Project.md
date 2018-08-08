@@ -1,4 +1,4 @@
-## 1. Keep it simple. Be agile!
+## 1. Keep it simple.
 Often, the technology you choose will never wind up mattering, because the product itself fails. Many teams go with a scaling technology and spend time and energy on a robust build, only to find out that there’s no market (or adoption) for their product.
 
 Whenever you want to build a product from scratch, the best option is to go with the easiest solution. It’s important to gauge interest in your product before you go through the trouble of building it. It’s okay if the technology for the proof of concept winds up being different from the one you use in the end.
@@ -7,15 +7,16 @@ As soon as you know that your concept will work, you can move forward with build
 
 **Think MVP**: first things first. Get a basic page running, then your first feature, then your second. The advantages of doing things this way are that you can evaluate progress in real-time and change direction as needed. You minimize your risk because your system is already running. You may not yet have all the features you had imagined, but it’s running!
 
-## 2. Think about your end user requirements
+## 2. Think about your end user
+
 Keep your problem space in mind. The technology you choose should depend on the problem you want to solve. Some things are better done in one language than another — for example, Python is great for computation and statistics.
 ### Users before technology
 Products should be built for their users. What product do you want to build? How can you create the best user experience? Think about who will be using your system. Will they work on desktops or tablets? Will they access things via a mobile connection (as 60% of all users currently do)? Should there be a desktop-style application? What browsers will be used most often?
 ### Speed & performance
 Do you have (excluding) criteria? Will the software be running in your intranet? If so, initial loading times could be less than optimal.
 Again, always think agile when possible. Is performance really a problem you need to deal with right now? Instead of spending time and money when you’re only working on Gen 1, you can worry about performance once you’ve crossed the appropriate size threshold.
-### Migrations & legacy systems
-Do you have databases and/or data which need to be migrated? Do you have legacy systems which need to be integrated with?  These and similar considerations need to be examined and evaluated.
+### Enterprise and Legacy systems
+Do you have databases and/or data which need to be migrated? Do you have a back-end enterprise system which need to be integrated with?  These and similar considerations need to be examined and evaluated.
 ### Security
 Security should never be neglected. Depending on the kind of data you work with, security could even be the most important factor. Determine why you need to secure something before deciding how to secure it. But remember, technology isn’t everything — keep in mind that security depends primarily on the skill set of your developers, the work environment and the policies you implement.
 ## 3. Go for open-source technologies
