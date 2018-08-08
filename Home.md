@@ -48,6 +48,8 @@ In the software development world they used to develop everything using a techni
 
 The problem is, by the time you’ve built something, it’s been a year later – and the whole thing is done, so if you need to make a fix, it’s a lot harder.
 
+Agile software development is a set of methods that result in fast and frequent delivery of value to your customers. It promotes well planned, small iterations by highly collaborative cross-functional teams. Agile methodologies provide an alternative to the sequential development and long release cycles traditionally associated with waterfall.
+
 Where as the MVP model (associated with SCRUM and Agile development) is the Minimum Viable Product.
 ### Continuous Delivery / DevOps
 Continuous Delivery, enabled by Agile product development practices, is about shipping small batches of software to production constantly, through automation. Continuous delivery makes the act of releasing dull and reliable, so organizations can deliver frequently, at less risk, and get feedback faster from end users.
