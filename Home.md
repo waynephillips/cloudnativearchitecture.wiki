@@ -26,7 +26,19 @@ Fault isolation In order to limit the risk associated with failure, we need to l
 
 
 ## Why can’t we keep doing what we’re doing?
-TBD (overview of monoliths, difficulties in provisioning/configuring servers)
+Let me explain why anyone should care about creating apps "this way" vs "past approaches" by setting some context. I think "past approaches" can be summed up as "get really good at predicting the future". This is the crux of the discussion. In the past we spent incredible time, energy, and money trying to "predict the future" :
+* predict future business models
+* predict what customers want 
+* predict the "best way" to design/architect a system
+* predict how to keep applications from failing
+* etc, etc. 
+
+Instead of trying to "get better at predicting the future", we want to build a *system* that "gets better at responding to change and unpredictability".  This system is made up of *people* and is delivered through technology.
+ 
+How do we predict what customers want? We don't; we run cheap experiments as quickly as we can by putting ideas/products/services in front of customers and measuring its impact.  
+How do we predict the best way to architect a system? We don't; we experiment within our organization and determine what fits best for its employees/capabilities/expectations by observation.  
+How do we predict how to keep applications from failing? We don't; we expect failure and architect for observability so we can quickly triage failures, restore service and leverage chaos testing to continuously prove this, and on and on. 
+
 ## What is essential in terms of capabilities and practices?
 ### Agile
 MVP
@@ -38,6 +50,5 @@ Microservices is an architectural approach to developing an application as a col
 Containers offer both efficiency and speed compared with standard virtual machines (VMs). Using operating system (OS)-level virtualization, a single OS instance is dynamically divided among one or more isolated containers, each with a unique writable file system and resource quota. The low overhead of creating and destroying containers combined with the high packing density in a single VM makes containers an ideal compute vehicle for deploying individual microservices
 ### Cloud Native Architecture Principles
 TBD (remind audience that just because we are developing or the cloud, the principles of good software design still apply. reinforce that OOP is still applicable for the cloud and that the knowledge developers gained in the past is most likely still valuable)
-
 
 
