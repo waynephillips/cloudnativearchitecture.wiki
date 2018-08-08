@@ -28,9 +28,9 @@ A simple pattern matching example:
 
 The machine then gives and output:
 
-Human: Do you know who Abraham Lincoln is?
+> Human: Do you know who Abraham Lincoln is?
 
-Robot: Abraham Lincoln was the US President during American civil war.
+> Robot: Abraham Lincoln was the US President during American civil war.
 
 Chatbot knows the answer only because his or her name is in the associated pattern. Similarly, chatbots respond to anything relating it to the associated patterns. But it can not go beyond the associated pattern. To take it to an advanced level algorithms can help.
 
@@ -41,25 +41,25 @@ Multinational Naive Bayes is the classic algorithm for text classification and N
 
 For example Sample Training set
 
-class: greeting  
+> class: greeting  
 
-“How you doing?”  
+> “How you doing?”  
 
-“good morning”  
+> “good morning”  
 
-“hi there”
+> “hi there”
 
 Few sample Input sentence classification:
 
-input: “Hello good morning”  
+> input: “Hello good morning”  
 
-term: “hello” (no matches)  
+> term: “hello” (no matches)  
 
-Term: “good” (class: greeting)  
+> Term: “good” (class: greeting)  
 
-term: “morning” (class: greeting)  
+> term: “morning” (class: greeting)  
 
-classification: greeting (score=2)
+> classification: greeting (score=2)
 
 With the help of equation, word matches are found for given some sample sentences for each class. Classification score identifies the class with the highest term matches but it also has some limitations. The score signifies which intent is most likely to the sentence but does not guarantee it is the perfect match. Highest score only provides the relativity base.
 
