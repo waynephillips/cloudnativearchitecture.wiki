@@ -3,6 +3,8 @@ As with any technological decision, there are pros and cons to each approach tha
 
 Orchestration is the traditional way of handling interactions between different services in Service-Oriented Architecture (SOA). With orchestration, there is typically one controller that acts as the “orchestrator” of the overall service interactions. This typically follows a request/response type pattern.
 
+![orchestrator benefits](https://github.com/ChicagoDMC/CloudNativeArchitecture/blob/master/images/orchestratorbenefts.jpg)
+
 For example, if three services needed to be called in a particular order, the orchestrator makes a call to each one, waiting for a response before calling the next.
 ### Benefits
 * Provides a good way for controlling the flow of the application when there is synchronous processing. For example, if Service A needs to complete successfully before Service B is invoked.
@@ -17,6 +19,8 @@ I tend to think of reactive architecture as an event-driven architecture pattern
 Think of it as coordination or choreography. The services know what to react to and how, ahead of time, like a marching band performing their big number after months of practice. Services use an event stream for asynchronous communication of events. Multiple services can consume the same events, do some processing, and then produce their own events back into the event stream, all at the same time. The event stream does not have any logic and is intended to be a dumb pipe.
 
 The asynchronous nature of a reactive architecture removes the blocking, or waiting, that happens with orchestration (request/response) type processing. Services can produce events and keep processing. Using an event stream for this enables communication between producer and consumers to be decoupled — the producer doesn’t need to know if the consumer is up and running before they produce an event, or if the consumer received the event that was produced.
+
+![Reactive](https://github.com/ChicagoDMC/CloudNativeArchitecture/blob/master/images/eventstream.jpg)
 
 Also, in some cases, producers may want to direct commands to a specific service and receive acknowledgement that the consumer received it. Additionally, consumers/producers may want to consume/produce events from/to the event stream. This is a valid pattern and often you will find both approaches used together in a reactive architecture.
 ### Benefits
