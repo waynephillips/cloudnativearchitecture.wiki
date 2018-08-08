@@ -1,5 +1,8 @@
 ## SOLID Principles
-The SOLID principles are not rules. They are not laws. They are not perfect truths. These are statements on the order of *‘An apple a day keeps the doctor away.’* This is a good principle, it is good advice, but it’s not a pure truth, nor is it a rule.
+Many of the patterns used for Object Oriented Design (OOD) can be applied to the development of microservices.
+
+One of the main tenets of OOD are the SOLID design principles. This acronym defines a set of design principles that are extremely useful when designing an extensible, maintainable object oriented system. Let’s look at how these might be applied to write SOLID microservices.
+
 ### Single Responsibility Principle
 The Single Responsibility Principle states that a class should do one thing and one thing only. When a class does too many things, it becomes harder to maintain and evolve over time.
 This applies equally well to microservices. 
