@@ -10,7 +10,10 @@ The main idea here is that subclasses maintain the correctness of the contract d
 Microservices don’t really have the notion of inheritance, but the idea is still applicable here. If I decide to completely replace the implementation of a service, the API should be maintained. That is, other applications shouldn’t know or care that the service has been written or rewritten in Java, Node.js or C#. One implementation can be transparently substituted for the other.
 
 ### Interface Segregation Principle
-TODO: Write Paragraph on how it applies to cloud native and microservices
+If you’ve ever worked with a class or interface that has 20 public methods, and you only needed to call one, you’ll understand the usefulness of this principle. Instead of creating one big uber-interface, create lots of smaller, narrowly defined interfaces. A single underlying class may implement all of them, but the calling code doesn’t have to know that.
+The same is true with microservices. You may think it’s easier to write a single API that returns the full domain object, but for many callers it’s overkill. For clients that only care about one or two fields, that’s extra network overhead as well as the time required to query for that data in the first place.
+Instead, create narrowly targeted interfaces, each defined with the client’s needs in mind, not those of the service writer. This may mean you have more API endpoints to maintain, but they’ll be targeted and easier to change over time.
+
 ### Dependency Inversion Principle
 TODO: Write Paragraph on how it applies to cloud native and microservices
 ## KISS
