@@ -1,6 +1,5 @@
 # Menu
-## Start Here
-* [Overview][What is Cloud Native]
+## [Overview][What is Cloud Native]
 * [Agile][Agile]
 * [Containers][Containers]
 * [Devops][Devops]
