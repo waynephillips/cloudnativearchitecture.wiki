@@ -1,4 +1,4 @@
-# Start Here
+# 1. Start Here
 * [Overview][What is Cloud Native]
 * [Agile][Agile]
 * [Containers][Containers]
@@ -6,7 +6,7 @@
 * [Microservices][Microservices]
 * [Cloud Native Architecture][Cloud Native Architecture]
 
-# Solution Design
+# 2. Solution Design
 * [Solution Design Principles][Software Design Principles]
 * [Domain Driven Design][Domain Driven Design]
 * [Event Storming][Event Storming]
@@ -14,7 +14,7 @@
 * [Conversational UI][Conversational UI]
 * [Low Code Development][Low Code Development]
 
-# Design Patterns
+# 3. Design Patterns
 * [Overview][Design Patterns]
 * [Azure Design Patterns](https://github.com/ChicagoDMC/CloudNativeArchitecture/wiki/Azure-Design-Patterns)
 * [Microservices Design Pattern](https://github.com/ChicagoDMC/CloudNativeArchitecture/wiki/Microservices-Design-Pattern)
@@ -22,11 +22,11 @@
 * [Event Driven Design][Event Driven Design]
 * [Mesh App and Service Design](https://github.com/ChicagoDMC/CloudNativeArchitecture/wiki/Mesh-app-and-service-architecture-(MASA))
 
-# Platforms and Tools
+# 4. Platforms and Tools
 * [Platforms and Tools][Platforms and Tools]
 * [Dependency Injection Frameworks](https://github.com/ChicagoDMC/CloudNativeArchitecture/wiki/Dependency-Injection-Frameworks)
 * [Event Driven Framework](https://github.com/ChicagoDMC/CloudNativeArchitecture/wiki/Event-Driven-Framework)
-# Other
+# 5. Other
 * [References][References]
 * [Choosing a Tech Stack][Choosing a Tech Stack]
 * [Gartner LIFESPAR](https://github.com/ChicagoDMC/CloudNativeArchitecture/wiki/Gartner-LIFESPAR)
