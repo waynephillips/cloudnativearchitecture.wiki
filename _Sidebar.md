@@ -6,7 +6,19 @@
 * [Microservices][Microservices]
 * [Cloud Native Architecture][Cloud Native Architecture]
 ## Learn More
+* [Domain Driven Design][Domain Driven Design]
+* [Event Storming][Event Storming]
+## Design Patterns
+* [Event Driven Design][Event Driven Design]
 * [References][References]
+## Platforms and Tools
+* [Platforms and Tools][Platforms and Tools]
+## Other
+* [Choosing a Tech Stack][Choosing a Tech Stack]
+* [Conversational UI][Conversational UI]
+* [Lod Code Development][Lod Code Development]
+* [Mobile Strategy][Mobile Strategy]
+
 
 
 
