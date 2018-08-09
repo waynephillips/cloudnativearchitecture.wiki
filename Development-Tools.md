@@ -1,3 +1,2 @@
 # Development Tools
 
-# DevOps Tools
