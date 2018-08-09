@@ -1,4 +1,3 @@
-## List of Dependency Injection Frameworks
 
 ### Spring.NET
 Spring.NET is one of the popular open source frameworks for Dependency Injection. Spring.NET supports .NET 4.0, .NET Client Profile 3.5 and 4.0, Silverlight 4.0 and 5.0, and Windows Phone 7.0 and 7.1.
