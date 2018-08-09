@@ -1,5 +1,6 @@
 # Menu
-* [Start here][home]
+* [Home][home]
+* [Start Here][Start Here]
 * [References][References]
 
 
