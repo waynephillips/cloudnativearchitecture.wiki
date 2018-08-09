@@ -1,19 +1,18 @@
-# Menu
-## [Overview][What is Cloud Native]
+# [Overview][What is Cloud Native]
 * [Agile][Agile]
 * [Containers][Containers]
 * [Devops][Devops]
 * [Microservices][Microservices]
 * [Cloud Native Architecture][Cloud Native Architecture]
-## Learn More
+# Learn More
 * [Domain Driven Design][Domain Driven Design]
 * [Event Storming][Event Storming]
-## Design Patterns
+# Design Patterns
 * [Event Driven Design][Event Driven Design]
 * [References][References]
-## Platforms and Tools
+# Platforms and Tools
 * [Platforms and Tools][Platforms and Tools]
-## Other
+# Other
 * [Choosing a Tech Stack][Choosing a Tech Stack]
 * [Conversational UI][Conversational UI]
 * [Lod Code Development][Lod Code Development]
