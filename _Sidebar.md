@@ -6,13 +6,6 @@
 * [Microservices][Microservices]
 * [Cloud Native Architecture][Cloud Native Architecture]
 
-# Design Patterns
-* [Overview][Design Patterns]
-* [Azure Design Patterns](https://github.com/ChicagoDMC/CloudNativeArchitecture/wiki/Azure-Design-Patterns)
-* [Microservices Design Pattern](https://github.com/ChicagoDMC/CloudNativeArchitecture/wiki/Microservices-Design-Pattern)
-* [Dependency Injection Pattern](https://github.com/ChicagoDMC/CloudNativeArchitecture/wiki/Dependency-Injection-Pattern)
-* [Event Driven Design][Event Driven Design]
-* [Mesh App and Service Design](https://github.com/ChicagoDMC/CloudNativeArchitecture/wiki/Mesh-app-and-service-architecture-(MASA))
 # Solution Design
 * [Solution Design Principles][Software Design Principles]
 * [Domain Driven Design][Domain Driven Design]
@@ -20,6 +13,15 @@
 * [Mobile Strategy][Mobile Strategy]
 * [Conversational UI][Conversational UI]
 * [Low Code Development][Low Code Development]
+
+# Design Patterns
+* [Overview][Design Patterns]
+* [Azure Design Patterns](https://github.com/ChicagoDMC/CloudNativeArchitecture/wiki/Azure-Design-Patterns)
+* [Microservices Design Pattern](https://github.com/ChicagoDMC/CloudNativeArchitecture/wiki/Microservices-Design-Pattern)
+* [Dependency Injection Pattern](https://github.com/ChicagoDMC/CloudNativeArchitecture/wiki/Dependency-Injection-Pattern)
+* [Event Driven Design][Event Driven Design]
+* [Mesh App and Service Design](https://github.com/ChicagoDMC/CloudNativeArchitecture/wiki/Mesh-app-and-service-architecture-(MASA))
+
 # Platforms and Tools
 * [Platforms and Tools][Platforms and Tools]
 * [Dependency Injection Frameworks](https://github.com/ChicagoDMC/CloudNativeArchitecture/wiki/Dependency-Injection-Frameworks)
