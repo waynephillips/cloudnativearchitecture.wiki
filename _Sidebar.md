@@ -7,7 +7,7 @@
 * [Cloud Native Architecture][Cloud Native Architecture]
 * [Software Design Principles][Software Design Principles]
 # Design Patterns
-* [Design Patterns][Design Patterns]
+* [Overview][Design Patterns]
 * [Azure Design Patterns](https://github.com/ChicagoDMC/CloudNativeArchitecture/wiki/Azure-Design-Patterns)
 * [Microservices Design Pattern](https://github.com/ChicagoDMC/CloudNativeArchitecture/wiki/Microservices-Design-Pattern)
 * [Dependency Injection Pattern](https://github.com/ChicagoDMC/CloudNativeArchitecture/wiki/Dependency-Injection-Pattern)
