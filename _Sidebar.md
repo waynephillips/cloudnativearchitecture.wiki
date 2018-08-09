@@ -24,6 +24,7 @@
 
 # 4. Platforms and Tools
 * [Platforms and Tools][Platforms and Tools]
+* [Azure Cloud](https://github.com/ChicagoDMC/CloudNativeArchitecture/wiki/Azure-Cloud-Platform)
 * [Dependency Injection Frameworks](https://github.com/ChicagoDMC/CloudNativeArchitecture/wiki/Dependency-Injection-Frameworks)
 * [Event Driven Framework](https://github.com/ChicagoDMC/CloudNativeArchitecture/wiki/Event-Driven-Framework)
 # 5. Other
