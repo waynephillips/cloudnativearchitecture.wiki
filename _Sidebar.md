@@ -1,8 +1,47 @@
 # Menu
 * [Start here][home]
-* [Technical documentation][techdocs]
-* [User manual][usermanual]
+* [References][References]
 
-[home]: https://github.com/myproject/wiki/Home
+ https://github.com/myproject/wiki/Home
 [techdocs]: https://github.com/myproject/wiki/Technical-documentation
 [usermanual]: https://github.com/myproject/wiki/User-manual
+
+
+[home]:https://github.com/ChicagoDMC/CloudNativeArchitecture/wiki
+
+[Start Here]:https://github.com/ChicagoDMC/CloudNativeArchitecture/wiki/*-Start-Here
+
+[Agile]:https://github.com/ChicagoDMC/CloudNativeArchitecture/wiki/Agile
+
+[Choosing a Tech Stack]:https://github.com/ChicagoDMC/CloudNativeArchitecture/wiki/Choosing-a-Tech-Stack
+
+[Cloud Native Architecture]:https://github.com/ChicagoDMC/CloudNativeArchitecture/wiki/Cloud-Native-Architecture
+
+[Conversational UI]:https://github.com/ChicagoDMC/CloudNativeArchitecture/wiki/Conversational-UI-Architecture
+
+[Containers]:https://github.com/ChicagoDMC/CloudNativeArchitecture/wiki/Containers
+
+[Design Patterns]:https://github.com/ChicagoDMC/CloudNativeArchitecture/wiki/Design-Patterns
+
+[Devops]:https://github.com/ChicagoDMC/CloudNativeArchitecture/wiki/DevOps
+
+[Domain Driven Design]:https://github.com/ChicagoDMC/CloudNativeArchitecture/wiki/Domain-Driven-Design
+
+[Event Driven Design]:https://github.com/ChicagoDMC/CloudNativeArchitecture/wiki/Event-Driven-Design
+
+[Event Storming]:https://github.com/ChicagoDMC/CloudNativeArchitecture/wiki/Event-Storming
+
+[Frameworks]:https://github.com/ChicagoDMC/CloudNativeArchitecture/wiki/Frameworks
+
+[Lod Code Development]:https://github.com/ChicagoDMC/CloudNativeArchitecture/wiki/Low-Code-Development
+
+[Microservices]:https://github.com/ChicagoDMC/CloudNativeArchitecture/wiki/Microservices
+
+[Mobile Strategy]:https://github.com/ChicagoDMC/CloudNativeArchitecture/wiki/Mobile-Strategy
+
+[Platforms and Tools]:https://github.com/ChicagoDMC/CloudNativeArchitecture/wiki/Platforms-and-Tools
+
+[References]:https://github.com/ChicagoDMC/CloudNativeArchitecture/wiki/References
+
+[Software Design Principles]:https://github.com/ChicagoDMC/CloudNativeArchitecture/wiki/Software-Design-Principles
+
