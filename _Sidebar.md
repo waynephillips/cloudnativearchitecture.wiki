@@ -12,7 +12,7 @@
 * [Event Storming][Event Storming]
 * [Mobile Strategy][Mobile Strategy]
 * [Conversational UI][Conversational UI]
-* [Low Code Development][Low Code Development]
+
 
 # 3. Design Patterns
 * [Overview][Design Patterns]
@@ -34,6 +34,7 @@
 # 7. Other
 * [References][References]
 * [Choosing a Tech Stack][Choosing a Tech Stack]
+* [Low Code Development][Low Code Development]
 * [Gartner LIFESPAR](https://github.com/ChicagoDMC/CloudNativeArchitecture/wiki/Gartner-LIFESPAR)
 
 
