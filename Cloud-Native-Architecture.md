@@ -1,4 +1,4 @@
-# Cloud Native Architecture (CNA) Principles
+
 ## 6 key architecture qualities
 Cloud Native Architectures enhance our ability to practice DevOps and Continuous Delivery, and they exploit the characteristics of Cloud Infrastructure. I define Cloud Native Architectures as having the following six qualities: 
 1. Modularity (via Microservices) 
