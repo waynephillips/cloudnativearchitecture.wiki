@@ -26,12 +26,12 @@
 * [Azure Cloud](https://github.com/ChicagoDMC/CloudNativeArchitecture/wiki/Azure-Cloud-Platform)
 * [SAP Cloud Platform](https://github.com/ChicagoDMC/CloudNativeArchitecture/wiki/SAP-Cloud-Platform)
 * [Google Cloud](https://github.com/ChicagoDMC/CloudNativeArchitecture/wiki/Google-Cloud-Platform)
-# Frameworks
+# 5. Frameworks
 * [Dependency Injection Frameworks](https://github.com/ChicagoDMC/CloudNativeArchitecture/wiki/Dependency-Injection-Frameworks)
 * [Event Driven Framework](https://github.com/ChicagoDMC/CloudNativeArchitecture/wiki/Event-Driven-Framework)
-# DevOps
+# 6. DevOps
 * [Devops Tools](https://github.com/ChicagoDMC/CloudNativeArchitecture/wiki/Devops-Tools)
-# 5. Other
+# 7. Other
 * [References][References]
 * [Choosing a Tech Stack][Choosing a Tech Stack]
 * [Gartner LIFESPAR](https://github.com/ChicagoDMC/CloudNativeArchitecture/wiki/Gartner-LIFESPAR)
