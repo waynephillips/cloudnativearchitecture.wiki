@@ -5,7 +5,7 @@
 * [Devops][Devops]
 * [Microservices][Microservices]
 * [Cloud Native Architecture][Cloud Native Architecture]
-* [Software Design Principles][Software Design Principles]
+
 # Design Patterns
 * [Overview][Design Patterns]
 * [Azure Design Patterns](https://github.com/ChicagoDMC/CloudNativeArchitecture/wiki/Azure-Design-Patterns)
@@ -14,6 +14,7 @@
 * [Event Driven Design][Event Driven Design]
 * [Mesh App and Service Design](https://github.com/ChicagoDMC/CloudNativeArchitecture/wiki/Mesh-app-and-service-architecture-(MASA))
 # Solution Design
+* [Software Design Principles][Software Design Principles]
 * [Domain Driven Design][Domain Driven Design]
 * [Event Storming][Event Storming]
 * [Mobile Strategy][Mobile Strategy]
