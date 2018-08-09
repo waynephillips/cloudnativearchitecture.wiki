@@ -11,15 +11,17 @@
 # Solution Design
 * [Software Design Principles][Software Design Principles]
 * [Event Driven Design][Event Driven Design]
+* [Mobile Strategy][Mobile Strategy]
+* [Conversational UI][Conversational UI]
+* [Low Code Development][Low Code Development]
 # Platforms and Tools
 * [Platforms and Tools][Platforms and Tools]
 * [Frameworks]
 # Other
 * [References][References]
 * [Choosing a Tech Stack][Choosing a Tech Stack]
-* [Conversational UI][Conversational UI]
-* [Low Code Development][Low Code Development]
-* [Mobile Strategy][Mobile Strategy]
+
+
 
 [home]:https://github.com/ChicagoDMC/CloudNativeArchitecture/wiki
 
