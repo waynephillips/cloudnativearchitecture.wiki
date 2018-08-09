@@ -1,0 +1,1 @@
+![Gartner Guidence Framework](https://github.com/ChicagoDMC/CloudNativeArchitecture/blob/master/images/gartner%20cloud%20guidence%20framework.png)
