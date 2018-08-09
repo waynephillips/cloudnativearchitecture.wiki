@@ -18,7 +18,7 @@
 # Platforms and Tools
 * [Platforms and Tools][Platforms and Tools]
 * [Frameworks]
-* [Event Driven Framework]https://github.com/ChicagoDMC/CloudNativeArchitecture/wiki/Event-Driven-Framework
+* [Event Driven Framework](https://github.com/ChicagoDMC/CloudNativeArchitecture/wiki/Event-Driven-Framework)
 # Other
 * [References][References]
 * [Choosing a Tech Stack][Choosing a Tech Stack]
