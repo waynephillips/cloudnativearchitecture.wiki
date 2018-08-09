@@ -4,7 +4,7 @@
 * [Containers][Containers]
 * [Devops][Devops]
 * [Microservices][Microservices]
-* [Cloud Native][Cloud Native Architecture]
+* [Cloud Native Architecture][Cloud Native Architecture]
 ## Learn More
 * [References][References]
 
