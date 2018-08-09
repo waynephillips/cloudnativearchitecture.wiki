@@ -5,12 +5,13 @@
 * [Devops][Devops]
 * [Microservices][Microservices]
 * [Cloud Native Architecture][Cloud Native Architecture]
-# Learn More
-* [Domain Driven Design][Domain Driven Design]
-* [Event Storming][Event Storming]
+# Design Patterns
+* [Design Patterns][Design Patterns]
+* [Event Driven Design][Event Driven Design]
 # Solution Design
 * [Software Design Principles][Software Design Principles]
-* [Event Driven Design][Event Driven Design]
+* [Domain Driven Design][Domain Driven Design]
+* [Event Storming][Event Storming]
 * [Mobile Strategy][Mobile Strategy]
 * [Conversational UI][Conversational UI]
 * [Low Code Development][Low Code Development]
