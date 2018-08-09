@@ -22,6 +22,7 @@
 # Other
 * [References][References]
 * [Choosing a Tech Stack][Choosing a Tech Stack]
+* [Gartner LIFESPAR](https://github.com/ChicagoDMC/CloudNativeArchitecture/wiki/Gartner-LIFESPAR)
 
 
 
