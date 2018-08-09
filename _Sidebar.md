@@ -9,6 +9,7 @@
 # Design Patterns
 * [Design Patterns][Design Patterns]
 * [Event Driven Design][Event Driven Design]
+* [Mesh App and Service Design](https://github.com/ChicagoDMC/CloudNativeArchitecture/wiki/Mesh-app-and-service-architecture-(MASA))
 # Solution Design
 * [Domain Driven Design][Domain Driven Design]
 * [Event Storming][Event Storming]
