@@ -5,11 +5,11 @@
 * [Devops][Devops]
 * [Microservices][Microservices]
 * [Cloud Native Architecture][Cloud Native Architecture]
+* [Software Design Principles][Software Design Principles]
 # Design Patterns
 * [Design Patterns][Design Patterns]
 * [Event Driven Design][Event Driven Design]
 # Solution Design
-* [Software Design Principles][Software Design Principles]
 * [Domain Driven Design][Domain Driven Design]
 * [Event Storming][Event Storming]
 * [Mobile Strategy][Mobile Strategy]
