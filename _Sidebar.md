@@ -22,11 +22,13 @@
 * [Event Driven Design][Event Driven Design]
 * [Mesh App and Service Design](https://github.com/ChicagoDMC/CloudNativeArchitecture/wiki/Mesh-app-and-service-architecture-(MASA))
 
-# 4. Platforms and Tools
-* [Platforms and Tools][Platforms and Tools]
+# 4. Cloud Platforms
 * [Azure Cloud](https://github.com/ChicagoDMC/CloudNativeArchitecture/wiki/Azure-Cloud-Platform)
 * [SAP Cloud Platform](https://github.com/ChicagoDMC/CloudNativeArchitecture/wiki/SAP-Cloud-Platform)
 * [Google Cloud](https://github.com/ChicagoDMC/CloudNativeArchitecture/wiki/Google-Cloud-Platform)
+# Development Tools
+[Developer Tools](https://github.com/ChicagoDMC/CloudNativeArchitecture/wiki/Development-Tools)
+[Devops Tools](https://github.com/ChicagoDMC/CloudNativeArchitecture/wiki/Devops-Tools)
 * [Dependency Injection Frameworks](https://github.com/ChicagoDMC/CloudNativeArchitecture/wiki/Dependency-Injection-Frameworks)
 * [Event Driven Framework](https://github.com/ChicagoDMC/CloudNativeArchitecture/wiki/Event-Driven-Framework)
 # 5. Other
