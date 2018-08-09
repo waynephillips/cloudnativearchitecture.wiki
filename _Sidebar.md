@@ -8,19 +8,18 @@
 # Learn More
 * [Domain Driven Design][Domain Driven Design]
 * [Event Storming][Event Storming]
-# Design Patterns
+# Solution Design
+* [Software Design Principles][Software Design Principles]
 * [Event Driven Design][Event Driven Design]
-* [References][References]
 # Platforms and Tools
 * [Platforms and Tools][Platforms and Tools]
+* [Frameworks]
 # Other
+* [References][References]
 * [Choosing a Tech Stack][Choosing a Tech Stack]
 * [Conversational UI][Conversational UI]
-* [Lod Code Development][Lod Code Development]
+* [Low Code Development][Low Code Development]
 * [Mobile Strategy][Mobile Strategy]
-
-
-
 
 [home]:https://github.com/ChicagoDMC/CloudNativeArchitecture/wiki
 
@@ -48,7 +47,7 @@
 
 [Frameworks]:https://github.com/ChicagoDMC/CloudNativeArchitecture/wiki/Frameworks
 
-[Lod Code Development]:https://github.com/ChicagoDMC/CloudNativeArchitecture/wiki/Low-Code-Development
+[Low Code Development]:https://github.com/ChicagoDMC/CloudNativeArchitecture/wiki/Low-Code-Development
 
 [Microservices]:https://github.com/ChicagoDMC/CloudNativeArchitecture/wiki/Microservices
 
