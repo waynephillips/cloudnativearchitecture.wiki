@@ -35,6 +35,7 @@
 # 7. Other
 * [References][References]
 * [Choosing a Tech Stack][Choosing a Tech Stack]
+* [Solution Architecture Canvas](https://github.com/ChicagoDMC/CloudNativeArchitecture/wiki/Solution-Architecture-Canvas)
 * [Low Code Development][Low Code Development]
 * [Gartner LIFESPAR](https://github.com/ChicagoDMC/CloudNativeArchitecture/wiki/Gartner-LIFESPAR)
 
