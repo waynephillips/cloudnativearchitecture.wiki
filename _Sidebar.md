@@ -33,7 +33,7 @@
 # 6. DevOps
 * [Devops Tools](https://github.com/ChicagoDMC/CloudNativeArchitecture/wiki/Devops-Tools)
 # 7. Other
-* [References][References]
+* [Further Reading][References]
 * [Choosing a Tech Stack][Choosing a Tech Stack]
 * [Solution Architecture Canvas](https://github.com/ChicagoDMC/CloudNativeArchitecture/wiki/Solution-Architecture-Canvas)
 * [Low Code Development][Low Code Development]
@@ -78,6 +78,6 @@
 
 [Platforms and Tools]:https://github.com/ChicagoDMC/CloudNativeArchitecture/wiki/Platforms-and-Tools
 
-[References]:https://github.com/ChicagoDMC/CloudNativeArchitecture/wiki/References
+[References]:https://github.com/ChicagoDMC/CloudNativeArchitecture/wiki/Reading
 
 [Software Design Principles]:https://github.com/ChicagoDMC/CloudNativeArchitecture/wiki/Software-Design-Principles
