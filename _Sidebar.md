@@ -7,7 +7,7 @@
 * [Cloud Native Architecture][Cloud Native Architecture]
 
 # 2. Solution Design
-* [Overview](https://github.com/ChicagoDMC/CloudNativeArchitecture/wiki/Software-Design-Principles)
+* [Overview](https://github.com/ChicagoDMC/CloudNativeArchitecture/wiki/Software-Architecture-Defined)
 * [Solution Design Principles][Software Design Principles]
 * [Domain Driven Design][Domain Driven Design]
 * [Event Storming][Event Storming]
