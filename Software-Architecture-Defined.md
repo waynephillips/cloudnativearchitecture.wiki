@@ -22,7 +22,7 @@ By now you must have understood that a good software architecture is extremely i
 
 3\. Increases **performance** of the platform
 
-4\. **Reduces costs**, avoids codes duplicity
+4\. **Reduces costs**, avoids code duplication
 
 5\. Implementing a **vision.** Looking at the architecture is an effective way to view the overall state of IT and to develop a vision of where the organization needs to or wants to go with it’s IT structure. A software architect sees the big picture. In order to carry the architecture through to a successful conclusion, it’s important that somebody owns the big picture and sells the vision throughout the entirety of the software development lifecycle, evolving it throughout the project if necessary and taking responsibility for ensuring that it’s delivered successfully.
 
@@ -32,11 +32,11 @@ By now you must have understood that a good software architecture is extremely i
 
 8\. Enables **quicker changes** in IT Systems. There is increased demand for systems to change quickly to meet rapidly evolving business needs, legislative requirements, etc.
 
-9\. Increases** quality** of the platform.
+9\. Increases ** quality** of the platform.
 
 10\. Helps **manage complexity**.
 
-11\. Makes the platform** faster**.
+11\. Makes the platform ** faster**.
 
 12\. Higher **adaptability**. New technical features, such a different front ends, or adding a business rule engine are easier to achieve, as your software architecture creates a clear separation of concerns.
 
