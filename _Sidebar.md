@@ -38,6 +38,7 @@
 * [Solution Architecture Canvas](https://github.com/ChicagoDMC/CloudNativeArchitecture/wiki/Solution-Architecture-Canvas)
 * [Low Code Development][Low Code Development]
 * [Gartner LIFESPAR](https://github.com/ChicagoDMC/CloudNativeArchitecture/wiki/Gartner-LIFESPAR)
+* [SAP Mobile HCPMS] (https://github.com/ChicagoDMC/CloudNativeArchitecture/wiki/SAP-Mobile-Strategy-with-HCPMS)
 
 
 
