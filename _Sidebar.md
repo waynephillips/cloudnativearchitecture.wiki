@@ -32,7 +32,7 @@
 * [Event Driven Framework](https://github.com/ChicagoDMC/CloudNativeArchitecture/wiki/Event-Driven-Framework)
 # 6. DevOps
 * [Devops Tools](https://github.com/ChicagoDMC/CloudNativeArchitecture/wiki/Devops-Tools)
-# 7. Dow and DMC Standards
+# 7. Dow Standards
 * [PII - TBD][home]
 * [Mobile - TBD][home]
 # 8. Other
