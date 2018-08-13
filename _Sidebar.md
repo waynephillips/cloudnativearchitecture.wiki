@@ -31,7 +31,7 @@
 * [Dependency Injection Frameworks](https://github.com/ChicagoDMC/CloudNativeArchitecture/wiki/Dependency-Injection-Frameworks)
 * [Event Driven Framework](https://github.com/ChicagoDMC/CloudNativeArchitecture/wiki/Event-Driven-Framework)
 # 6. DevOps
-* [Devops Tools](https://github.com/ChicagoDMC/CloudNativeArchitecture/wiki/Devops-Tools)
+* [Devops Tools](https://github.com/ChicagoDMC/development/wiki/DevOps)
 # 7. Dow Standards
 * [PII - TBD][home]
 * [Mobile - TBD][home]
