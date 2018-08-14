@@ -24,10 +24,10 @@
 * [Mesh App and Service Design](https://github.com/ChicagoDMC/CloudNativeArchitecture/wiki/Mesh-app-and-service-architecture-(MASA))
 
 # 4. Cloud Platforms
-* Cloud Native Zone
-* [Azure Cloud](https://github.com/ChicagoDMC/CloudNativeArchitecture/wiki/Azure-Cloud-Platform)
-* [SAP Cloud Platform](https://github.com/ChicagoDMC/CloudNativeArchitecture/wiki/SAP-Cloud-Platform)
-* [Google Cloud](https://github.com/ChicagoDMC/CloudNativeArchitecture/wiki/Google-Cloud-Platform)
+* Dow Cloud Native Zone
+* [Azure Cloud Services](https://github.com/ChicagoDMC/CloudNativeArchitecture/wiki/Azure-Cloud-Platform)
+* [SAP Cloud Services](https://github.com/ChicagoDMC/CloudNativeArchitecture/wiki/SAP-Cloud-Platform)
+* [Google Cloud Services](https://github.com/ChicagoDMC/CloudNativeArchitecture/wiki/Google-Cloud-Platform)
 # 5. Frameworks
 * [Dependency Injection Frameworks](https://github.com/ChicagoDMC/CloudNativeArchitecture/wiki/Dependency-Injection-Frameworks)
 * [Event Driven Framework](https://github.com/ChicagoDMC/CloudNativeArchitecture/wiki/Event-Driven-Framework)
