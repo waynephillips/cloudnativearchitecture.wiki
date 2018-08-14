@@ -6,7 +6,7 @@ The architecture is the primary carrier of system qualities such as scalability,
 
 By building effective architecture, you can identify design risks and mitigate them early in the development process. Software architecture dictates technical standards, including software coding standards, tools, and platforms. It gives the right technical solutions to ensure your success.
 
- 
+ ![Business Agility Complements Technical Agility](https://github.com/ChicagoDMC/CloudNativeArchitecture/blob/master/images/business%20agility%20picture.png)
 
 ## 15 BENEFITS OF SOFTWARE ARCHITECTURE
 
