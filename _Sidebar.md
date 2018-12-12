@@ -15,7 +15,7 @@
 * [Mobile Strategy][Mobile Strategy]
 * [Conversational UI][Conversational UI]
 * [Diagramming](https://github.com/Dow/CloudNativeArchitecture/wiki/Diagram-Solution-Architecture)
-
+* [Solution Architecture Canvas](https://github.com/ChicagoDMC/CloudNativeArchitecture/wiki/Solution-Architecture-Canvas)
 
 # 3. Design Patterns
 * [Overview][Design Patterns]
@@ -41,7 +41,6 @@
 # 8. Other
 * [Further Reading][References]
 * [Choosing a Tech Stack][Choosing a Tech Stack]
-* [Solution Architecture Canvas](https://github.com/ChicagoDMC/CloudNativeArchitecture/wiki/Solution-Architecture-Canvas)
 * [Low Code Development][Low Code Development]
 * [Gartner LIFESPAR](https://github.com/ChicagoDMC/CloudNativeArchitecture/wiki/Gartner-LIFESPAR)
 * [SAP Mobile HCPMS](https://github.com/ChicagoDMC/CloudNativeArchitecture/wiki/SAP-Mobile-Strategy-with-HCPMS)
