@@ -41,6 +41,8 @@ landscape. The focus should be on people (actors, roles, personas, etc) and soft
 The next step is to illustrate the high-level technology choices with a Container diagram. A "container" is something like a web application, mobile app, desktop
 application, database, file system, etc. Essentially, a container is a separately deployable unit that executes code or stores data. The Container diagram shows the high-level shape of the software architecture and how responsibilities are distributed across it. It also shows the major technology choices and how the containers communicate with one another.
 
+![](https://github.com/Dow/CloudNativeArchitecture/blob/master/images/bigbankplc-Container.png)
+
 * **Scope:** A single software system.
 * **Primary elements: **Containers within the software system in scope.
 * **Supporting elements:** People and software systems directly connected to the containers.
@@ -51,6 +53,8 @@ application, database, file system, etc. Essentially, a container is a separatel
 ## Level 3: Component diagram
 Next you can zoom in to each container further to visualize the major structural building blocks and their interactions. The Component diagram shows how a
 container is made up of a number of components, what each of those components are, their responsibilities and the technology/implementation details. If your components don’t all fit on a single diagram, create multiple versions showing different portions of the container.
+
+![](https://github.com/Dow/CloudNativeArchitecture/blob/master/images/bigbankplc-Component.png)
 
 * **Scope:** A single container.
 * **Primary elements:** Components within the container in scope. 
