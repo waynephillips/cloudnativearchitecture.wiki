@@ -21,7 +21,7 @@ Ambiguous software architecture diagrams lead to misunderstanding, which can slo
 
 To create these maps of your code, you first need a common set of abstractions to create a ubiquitous language to use to describe the static structure of your software system. The C4 model considers the static structures of a software system in terms of _containers_ (applications, data stores, microservices, etc.), _components_, and _code_. It also considers the _people_ who use the software systems that we build.
 
-
+![](https://github.com/Dow/CloudNativeArchitecture/blob/master/images/c4abstractions.png)
 
 # Core Diagrams
 
