@@ -29,6 +29,8 @@ To create these maps of your code, you first need a common set of abstractions t
 A System Context diagram is a good starting point for diagramming and documenting a software system, allowing you to step back and see the big picture. Draw a diagram showing your system as a box in the centre, surrounded by its users and the other systems that it interacts with. Detail isn't important here as this is your zoomed out view showing a big picture of the system
 landscape. The focus should be on people (actors, roles, personas, etc) and software systems rather thantechnologies, protocols and other low-level details.
 
+![](https://github.com/Dow/CloudNativeArchitecture/blob/master/images/bigbankplc-SystemContext.png)
+
 * **Scope:** A single software system.
 * **Primary elements:**  The software system in scope. 
 * **Supporting elements:** People and software systems directly connected to the software system in scope.
