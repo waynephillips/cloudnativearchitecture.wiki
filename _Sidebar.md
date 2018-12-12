@@ -11,7 +11,7 @@
 * [Solution Design Principles][Software Design Principles]
 * [Microservices Design](https://github.com/Dow/CloudNativeArchitecture/wiki/Microservices-Architecture)
 * [Domain Driven Design][Domain Driven Design]
-* [Event Storming][Event Storming]
+** [Event Storming][Event Storming]
 * [Mobile Strategy][Mobile Strategy]
 * [Conversational UI][Conversational UI]
 * [Diagramming](https://github.com/Dow/CloudNativeArchitecture/wiki/Diagram-Solution-Architecture)
