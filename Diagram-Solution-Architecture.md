@@ -93,7 +93,22 @@ The C4 model doesn't prescribe any particular notation, and I would recommend th
 Make sure that you have a key/legend to describe any notation that you're using, even if it's obvious to you. This should cover colours, shapes, acronyms, line styles, borders, sizing, etc. Your notation should ideally remain consistent across each level of detail. Here is the diagram key/legend for the container diagram shown previously.
 
 
+And here are some recommendations related to notation.
 
+**Diagrams**
+* Every diagram should have a title describing the diagram type and scope (e.g. "System Context diagram for My Software System").
+* Every diagram should have a key/legend explaining the notation being used (e.g. shapes, colours, border styles, line types, arrow heads, etc).
+* Acronyms and abbreviations (business/domain or technology) should be understandable by all audiences, or explained in the diagram key/legend.
+
+**Elements**
+* The type of every element should be explicitly specified (e.g. Person, Software System, Container or Component).
+* Every element should have a short description, to provide an "at a glance" view of key responsibilities.
+* Every container and component should have a technology explicitly specified.
+
+**Relationships**
+* Every line should represent a unidirectional relationship.
+* Every line should be labelled, the label being consistent with the direction and intent of the relationship (e.g. dependency or data flow).
+* Relationships between containers (typically these represent inter-process communication) should have a technology/protocol explicitly labelled.
 
 ## Summary
 
