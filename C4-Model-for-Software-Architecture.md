@@ -41,7 +41,7 @@ landscape. The focus should be on people (actors, roles, personas, etc) and soft
 The next step is to illustrate the high-level technology choices with a Container diagram. A "container" is something like a web application, mobile app, desktop
 application, database, file system, etc. Essentially, a container is a separately deployable unit that executes code or stores data. The Container diagram shows the high-level shape of the software architecture and how responsibilities are distributed across it. It also shows the major technology choices and how the containers communicate with one another.
 
-![](https://github.com/Dow/CloudNativeArchitecture/blob/master/images/bigbankplc-Container.png)
+![](https://github.com/Dow/CloudNativeArchitecture/blob/master/images/bigbankplc-Containers.png)
 
 * **Scope:** A single software system.
 * **Primary elements: **Containers within the software system in scope.
@@ -54,7 +54,7 @@ application, database, file system, etc. Essentially, a container is a separatel
 Next you can zoom in to each container further to visualize the major structural building blocks and their interactions. The Component diagram shows how a
 container is made up of a number of components, what each of those components are, their responsibilities and the technology/implementation details. If your components don’t all fit on a single diagram, create multiple versions showing different portions of the container.
 
-![](https://github.com/Dow/CloudNativeArchitecture/blob/master/images/bigbankplc-Component.png)
+![](https://github.com/Dow/CloudNativeArchitecture/blob/master/images/bigbankplc-Components.png)
 
 * **Scope:** A single container.
 * **Primary elements:** Components within the container in scope. 
@@ -65,6 +65,8 @@ container is made up of a number of components, what each of those components ar
 ## Level 4: Code
 Finally, if you really want or need to, you can zoom into an individual component to show how that component is implemented. 
 This is an optional level of detail and is often available on-demand from tooling such as IDEs. Ideally this diagram would be automatically generated using tooling (e.g. an IDE or UML modeling tool), and you should consider showing only those attributes and methods that allow you to tell the story that you want to tell. This level of detail is not recommended for anything but the most important or complex components.
+
+![](https://github.com/Dow/CloudNativeArchitecture/blob/master/images/bigbankplc-Classes.png)
 
 * **Scope:** A single component.
 * **Primary elements:** Code elements (e.g. classes, interfaces, objects, functions, database tables, etc) within the component in scope.
