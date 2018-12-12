@@ -1,6 +1,6 @@
 Architecture Canvas is a single page representation of architecture depicting the key elements that capture the architecture of a solution, thereby functioning as a conversation starter. It enables key stakeholders from diverse backgrounds, such as product owners, devops engineers, architects, and developers to come together and discuss and collaborate on architecture from a simple, single page visual.
 
-![Solution Architecture Canvas](https://github.com/ChicagoDMC/CloudNativeArchitecture/blob/master/images/PNG%20image.png)
+![Solution Architecture Canvas](https://github.com/Dow/CloudNativeArchitecture/blob/master/images/CDMC_Solution_Architecture_Canvas_v5_-_Final.png)
 
 
 ### It has eight sections. 
