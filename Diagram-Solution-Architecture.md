@@ -93,6 +93,10 @@ The C4 model doesn't prescribe any particular notation, and I would recommend th
 Make sure that you have a key/legend to describe any notation that you're using, even if it's obvious to you. This should cover colours, shapes, acronyms, line styles, borders, sizing, etc. Your notation should ideally remain consistent across each level of detail. Here is the diagram key/legend for the container diagram shown previously.
 
 
+
+
+## Summary
+
 The C4 model is a simple way to communicate software architecture at different levels of abstraction, so that you can tell different stories to different audiences. It's also a way to introduce (often, reintroduce) some rigour and lightweight modeling to software development teams.
 
 This gives you enough information to start discussing with the business / non-tech people (Context), then move to the infrastructure / non-coding people (Container)  and finally show to the technical / programming people the desired approach (Component) . For the most part, the first 3 Cs will be sufficient.
