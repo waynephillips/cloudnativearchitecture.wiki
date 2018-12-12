@@ -1,0 +1,92 @@
+# How to diagram the architecture of your solution
+
+_We will follow the  C4 approach to architecture diagramming._[ https://c4model.com/ ](#)
+
+## Key Takeaways
+- The creation of software diagrams has been scaled back as a result of the shift to agile methodologies. When diagrams are created, they are often confusing and unclear. 
+- The C4 model consists of a hierarchical set of software architecture diagrams for context, containers, components, and code.
+- The hierarchy of the C4 diagrams provides different levels of abstraction, each of which is relevant to a different audience.
+- Avoid ambiguity in your diagrams by including a sufficient amount of text as well as a key/legend for the notation you use.
+
+---- 
+## Overview
+
+Software architecture diagrams are a fantastic way to communicate how you are planning to build a software system (up-front design) or how an existing software system works (retrospective documentation, knowledge sharing, and learning).
+
+However, it's very likely that the majority of the software architecture diagrams you've seen are a confused mess of boxes and lines. An unfortunate and unintended side effect of the Manifesto for Agile Software Development is that many teams have stopped or scaled back their diagramming and documentation efforts, including the use of UML.
+
+These same teams now tend to rely on ad hoc diagrams that they draw on a whiteboard or put together using general-purpose diagramming tools such as Microsoft Visio. 
+
+Ambiguous software architecture diagrams lead to misunderstanding, which can slow a good team down. In the DMC, we really should be striving to create better software architecture diagrams to support knowledge transfer, support teams, learning, maintainability, etc.
+
+To create these maps of your code, you first need a common set of abstractions to create a ubiquitous language to use to describe the static structure of your software system. The C4 model considers the static structures of a software system in terms of _containers_ (applications, data stores, microservices, etc.), _components_, and _code_. It also considers the _people_ who use the software systems that we build.
+
+![](DraggedImage.tiff)
+
+# Core Diagrams
+
+## Level 1: System context diagram
+A System Context diagram is a good starting point for diagramming and documenting a software system, allowing you to step back and see the big picture. Draw a diagram showing your system as a box in the centre, surrounded by its users and the other systems that it interacts with. Detail isn't important here as this is your zoomed out view showing a big picture of the system
+landscape. The focus should be on people (actors, roles, personas, etc) and software systems rather thantechnologies, protocols and other low-level details.
+
+_Scope: _ A single software system.
+_Primary elements: _ The software system in scope. 
+_Supporting elements: _ People and software systems directly connected to the software system in scope.
+_Intended audience:_ Everybody, both technical and non-technical people, inside and outside of the software development team.
+_Artifacts_: DMC Solution Architecture Canvas, Github Report Readme.md
+
+## Level 2: Container diagram
+The next step is to illustrate the high-level technology choices with a Container diagram. A "container" is something like a web application, mobile app, desktop
+application, database, file system, etc. Essentially, a container is a separately deployable unit that executes code or stores data. The Container diagram shows the high-level shape of the software architecture and how responsibilities are distributed across it. It also shows the major technology choices and how the containers communicate with one another.
+
+_Scope:_ A single software system.
+_Primary elements:_ Containers within the software system in scope.
+_Supporting elements: _People and software systems directly connected to the containers.
+_Intended audience: _Technical people inside and outside of the software development team; including software architects, developers and operations/support staff.
+_Artifacts_: Visio or Powerpoint file, Github Report Readme.md
+_Notes:_ This diagram says nothing about deployment scenarios, clustering, replication, failover, etc.
+
+## Level 3: Component diagram
+Next you can zoom in to each container further to visualize the major structural building blocks and their interactions. The Component diagram shows how a
+container is made up of a number of components, what each of those components are, their responsibilities and the technology/implementation details. If your components don’t all fit on a single diagram, create multiple versions showing different portions of the container.
+
+_Scope:_ A single container.
+_Primary elements:_ Components within the container in scope. 
+_Supporting elements:_ Containers (within the software system in scope) plus people and software systems directly connected to the components.
+Intended audience: Software architects and developers.
+_Artifacts_: Visio or Powerpoint file, Github Report Readme.md
+
+## Level 4: Code
+Finally, if you really want or need to, you can zoom into an individual component to show how that component is implemented. 
+This is an optional level of detail and is often available on-demand from tooling such as IDEs. Ideally this diagram would be automatically generated using tooling (e.g. an IDE or UML modeling tool), and you should consider showing only those attributes and methods that allow you to tell the story that you want to tell. This level of detail is not recommended for anything but the most important or complex components.
+
+_Scope:_ A single component.
+_Primary elements:_ Code elements (e.g. classes, interfaces, objects, functions, database tables, etc) within the component in scope.
+_Intended audience:_ Software architects and developers.
+_Artifacts_: Github Report Readme.md
+
+# Additional and Required Diagrams
+
+## Deployment diagram
+A deployment diagram allows you to illustrate how containers in the static model are mapped to Dow’s infrastructure/cloud environments. This deployment diagram is based upon Dow’s standard cloud deployment diagram, although simplified slightly to show the mapping between containers and deployment nodes. A deployment node is something like physical infrastructure (e.g. a physical server or device), virtualized infrastructure (e.g. IaaS, PaaS, a virtual machine), containerized infrastructure (e.g. a Kubernetes container/cluster), an execution environment (e.g. a database server, Azure PaaS), etc. 
+
+_Scope_: A single software system.
+_Primary elements:_ Deployment nodes and containers within the software system in scope.
+_Intended audience:_ Technical people inside and outside of the software development team; including software architects, developers and operations/support staff.
+_Artifacts_: Visio diagram, Github Report Readme.md
+
+# Notation
+The C4 model doesn't prescribe any particular notation, and I would recommend that you stick with a simple notation that works well on whiteboards, paper, sticky notes, index cards, and a variety of diagramming tools. You can use UML as your notation, too, with the appropriate use of packages, components, and stereotypes. Regardless of the notation that you use, I would recommend that every element includes a name, the element type (i.e., "Person", "Software System", "Container", or "Component"), a technology choice (if appropriate), and some descriptive text. It might seem unusual to include so much text in a diagram, but this additional text removes much of ambiguity typically seen on software architecture diagrams.
+
+Make sure that you have a key/legend to describe any notation that you're using, even if it's obvious to you. This should cover colours, shapes, acronyms, line styles, borders, sizing, etc. Your notation should ideally remain consistent across each level of detail. Here is the diagram key/legend for the container diagram shown previously.
+
+![](DraggedImage-1.tiff)
+
+The C4 model is a simple way to communicate software architecture at different levels of abstraction, so that you can tell different stories to different audiences. It's also a way to introduce (often, reintroduce) some rigour and lightweight modeling to software development teams.
+
+This gives you enough information to start discussing with the business / non-tech people (Context), then move to the infrastructure / non-coding people (Container)  and finally show to the technical / programming people the desired approach (Component) . For the most part, the first 3 Cs will be sufficient.
+
+After this you can extend the diagrams to what fits the needs based of the project.
+- Do you need to model an entity which constantly changes states and guides the flow on your application? If so, create a state machine diagram.
+- Do you need to show the interaction between your newly created classes that nobody else knows? If so, Draw a sequence diagram.
+- Do you want to show how you imagine the user view of the web application? Draw it in a napkin, whiteboard, paper (and then have the XD team create the appropriate wireframes). 
