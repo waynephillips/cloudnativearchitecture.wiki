@@ -39,12 +39,12 @@ landscape. The focus should be on people (actors, roles, personas, etc) and soft
 The next step is to illustrate the high-level technology choices with a Container diagram. A "container" is something like a web application, mobile app, desktop
 application, database, file system, etc. Essentially, a container is a separately deployable unit that executes code or stores data. The Container diagram shows the high-level shape of the software architecture and how responsibilities are distributed across it. It also shows the major technology choices and how the containers communicate with one another.
 
-_Scope:_ A single software system.
-_Primary elements:_ Containers within the software system in scope.
-_Supporting elements: _People and software systems directly connected to the containers.
-_Intended audience: _Technical people inside and outside of the software development team; including software architects, developers and operations/support staff.
-_Artifacts_: Visio or Powerpoint file, Github Report Readme.md
-_Notes:_ This diagram says nothing about deployment scenarios, clustering, replication, failover, etc.
+* **Scope:** A single software system.
+* **Primary elements: **Containers within the software system in scope.
+* Supporting elements: People and software systems directly connected to the containers.
+* **Intended audience:** Technical people inside and outside of the software development team; including software architects, developers and operations/support staff.
+* **Artifacts:** Visio or Powerpoint file, Github Report Readme.md
+* **Notes:** This diagram says nothing about deployment scenarios, clustering, replication, failover, etc.
 
 ## Level 3: Component diagram
 Next you can zoom in to each container further to visualize the major structural building blocks and their interactions. The Component diagram shows how a
