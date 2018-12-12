@@ -13,9 +13,9 @@ When designing a solution with Microservices, there are a series of questions th
 - How to make testing easier?
 - How to implement a UI screen or page that displays data from multiple services?
 
-Before you begin, you must start somewhere. It starts with the Business Challenge. What problem or opportunity are you trying to address.
+Before you begin, you must start somewhere. It starts with the Business Challenge. What problem or opportunity are you trying to address. From there you will want to decompose the application into services. 
+See below for more details and the appropriate design pattern(s) to help answer these questions.
 
- Business Challenge
 ## Microservices Architecture
 - Decomposition
 	- How to decompose an application into services?
