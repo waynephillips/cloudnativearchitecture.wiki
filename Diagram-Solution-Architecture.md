@@ -35,7 +35,7 @@ landscape. The focus should be on people (actors, roles, personas, etc) and soft
 * **Primary elements:**  The software system in scope. 
 * **Supporting elements:** People and software systems directly connected to the software system in scope.
 * **Intended audience:** Everybody, both technical and non-technical people, inside and outside of the software development team.
-* **Artifacts:** DMC Solution Architecture Canvas, Github Report Readme.md
+* **Artifacts:** [DMC Solution Architeture Canvas](https://github.com/Dow/CloudNativeArchitecture/wiki/Solution-Architecture-Canvas), Github Report Readme.md
 
 ## Level 2: Container diagram
 The next step is to illustrate the high-level technology choices with a Container diagram. A "container" is something like a web application, mobile app, desktop
