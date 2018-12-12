@@ -1,5 +1,9 @@
 The microservice architecture is an architectural style that structures an application as a set of loosely coupled, services organized around business capabilities.
 
+The goal of the microservice architecture is to accelerate software development by enabling continuous delivery/deployment.
+
+![Microservice Success Triangle](https://github.com/Dow/CloudNativeArchitecture/blob/master/images/successtriangle.png)
+
 When designing a solution with Microservices, there are a series of questions that will need to be addressed:
 - How to decompose an application into services?
 - How to deploy an application’s services? 
