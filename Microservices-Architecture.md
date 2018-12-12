@@ -31,6 +31,8 @@ When designing a solution with Microservices, there are a series of questions th
 Before you begin, you must start somewhere. It starts with the Business Challenge. What problem or opportunity are you trying to address. From there you will want to decompose the application into services. 
 See below for more details and the appropriate design pattern(s) to help answer these questions.
 
+![](https://github.com/Dow/CloudNativeArchitecture/blob/master/images/Microservices%20Design%20Pattern.png)
+
 ## Microservices Architecture
 - Decomposition
 	- How to decompose an application into services?
