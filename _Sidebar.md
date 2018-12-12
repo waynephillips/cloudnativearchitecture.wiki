@@ -14,6 +14,7 @@
 * [Event Storming][Event Storming]
 * [Mobile Strategy][Mobile Strategy]
 * [Conversational UI][Conversational UI]
+* [Diagramming](https://github.com/Dow/CloudNativeArchitecture/wiki/Diagram-Solution-Architecture)
 
 
 # 3. Design Patterns
