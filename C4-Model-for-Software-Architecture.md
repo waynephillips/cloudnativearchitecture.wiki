@@ -78,6 +78,8 @@ This is an optional level of detail and is often available on-demand from toolin
 ## Deployment diagram
 A deployment diagram allows you to illustrate how containers in the static model are mapped to Dow’s infrastructure/cloud environments. This deployment diagram is based upon Dow’s standard cloud deployment diagram, although simplified slightly to show the mapping between containers and deployment nodes. A deployment node is something like physical infrastructure (e.g. a physical server or device), virtualized infrastructure (e.g. IaaS, PaaS, a virtual machine), containerized infrastructure (e.g. a Kubernetes container/cluster), an execution environment (e.g. a database server, Azure PaaS), etc. 
 
+![](https://github.com/Dow/CloudNativeArchitecture/blob/master/images/3.18%20-%20Logical_Infra_Tech_Design_Sample_Service_Portal%20(1).png)
+
 * **Scope:** A single software system.
 * **Primary elements:** Deployment nodes and containers within the software system in scope.
 * **Intended audience:** Technical people inside and outside of the software development team; including software architects, developers and operations/support staff.
