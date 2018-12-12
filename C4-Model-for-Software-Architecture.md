@@ -41,7 +41,7 @@ application, database, file system, etc. Essentially, a container is a separatel
 
 * **Scope:** A single software system.
 * **Primary elements: **Containers within the software system in scope.
-* Supporting elements: People and software systems directly connected to the containers.
+* **Supporting elements:** People and software systems directly connected to the containers.
 * **Intended audience:** Technical people inside and outside of the software development team; including software architects, developers and operations/support staff.
 * **Artifacts:** Visio or Powerpoint file, Github Report Readme.md
 * **Notes:** This diagram says nothing about deployment scenarios, clustering, replication, failover, etc.
@@ -50,30 +50,30 @@ application, database, file system, etc. Essentially, a container is a separatel
 Next you can zoom in to each container further to visualize the major structural building blocks and their interactions. The Component diagram shows how a
 container is made up of a number of components, what each of those components are, their responsibilities and the technology/implementation details. If your components don’t all fit on a single diagram, create multiple versions showing different portions of the container.
 
-_Scope:_ A single container.
-_Primary elements:_ Components within the container in scope. 
-_Supporting elements:_ Containers (within the software system in scope) plus people and software systems directly connected to the components.
-Intended audience: Software architects and developers.
-_Artifacts_: Visio or Powerpoint file, Github Report Readme.md
+* **Scope:** A single container.
+* **Primary elements:** Components within the container in scope. 
+* **Supporting elements:** Containers (within the software system in scope) plus people and software systems directly connected to the components.
+* **Intended audience:** Software architects and developers.
+* **Artifacts:** Visio or Powerpoint file, Github Report Readme.md
 
 ## Level 4: Code
 Finally, if you really want or need to, you can zoom into an individual component to show how that component is implemented. 
 This is an optional level of detail and is often available on-demand from tooling such as IDEs. Ideally this diagram would be automatically generated using tooling (e.g. an IDE or UML modeling tool), and you should consider showing only those attributes and methods that allow you to tell the story that you want to tell. This level of detail is not recommended for anything but the most important or complex components.
 
-_Scope:_ A single component.
-_Primary elements:_ Code elements (e.g. classes, interfaces, objects, functions, database tables, etc) within the component in scope.
-_Intended audience:_ Software architects and developers.
-_Artifacts_: Github Report Readme.md
+* **Scope:** A single component.
+* **Primary elements:** Code elements (e.g. classes, interfaces, objects, functions, database tables, etc) within the component in scope.
+* **Intended audience:** Software architects and developers.
+* **Artifacts:** Github Report Readme.md
 
 # Additional and Required Diagrams
 
 ## Deployment diagram
 A deployment diagram allows you to illustrate how containers in the static model are mapped to Dow’s infrastructure/cloud environments. This deployment diagram is based upon Dow’s standard cloud deployment diagram, although simplified slightly to show the mapping between containers and deployment nodes. A deployment node is something like physical infrastructure (e.g. a physical server or device), virtualized infrastructure (e.g. IaaS, PaaS, a virtual machine), containerized infrastructure (e.g. a Kubernetes container/cluster), an execution environment (e.g. a database server, Azure PaaS), etc. 
 
-_Scope_: A single software system.
-_Primary elements:_ Deployment nodes and containers within the software system in scope.
-_Intended audience:_ Technical people inside and outside of the software development team; including software architects, developers and operations/support staff.
-_Artifacts_: Visio diagram, Github Report Readme.md
+* **Scope:** A single software system.
+* **Primary elements:** Deployment nodes and containers within the software system in scope.
+* **Intended audience:** Technical people inside and outside of the software development team; including software architects, developers and operations/support staff.
+* **Artifacts:** Visio diagram, Github Report Readme.md
 
 # Notation
 The C4 model doesn't prescribe any particular notation, and I would recommend that you stick with a simple notation that works well on whiteboards, paper, sticky notes, index cards, and a variety of diagramming tools. You can use UML as your notation, too, with the appropriate use of packages, components, and stereotypes. Regardless of the notation that you use, I would recommend that every element includes a name, the element type (i.e., "Person", "Software System", "Container", or "Component"), a technology choice (if appropriate), and some descriptive text. It might seem unusual to include so much text in a diagram, but this additional text removes much of ambiguity typically seen on software architecture diagrams.
