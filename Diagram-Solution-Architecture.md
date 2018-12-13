@@ -36,8 +36,8 @@ landscape. The focus should be on people (actors, roles, personas, etc) and soft
 * **Scope:** A single software system.
 * **Primary elements:**  The software system in scope. 
 * **Supporting elements:** People and software systems directly connected to the software system in scope.
-* **Intended audience:** Everybody, both technical and non-technical people, inside and outside of the software development team.
-* **Artifacts:** [DMC Solution Architeture Canvas](https://github.com/Dow/CloudNativeArchitecture/wiki/Solution-Architecture-Canvas), Github Report Readme.md
+* **Intended audience:** Everybody, both technical and non-technical people, inside and outside of the software development team. To be delivered as part of the initial project concept.
+* **Artifacts:** [DMC Solution Architeture Canvas](https://github.com/Dow/CloudNativeArchitecture/wiki/Solution-Architecture-Canvas), Github Repo Readme.md
 
 ## Level 2: Container diagram
 The next step is to illustrate the high-level technology choices with a Container diagram. A "container" is something like a web application, mobile app, desktop
@@ -50,8 +50,8 @@ application, database, file system, etc. Essentially, a container is a separatel
 * **Scope:** A single software system.
 * **Primary elements: **Containers within the software system in scope.
 * **Supporting elements:** People and software systems directly connected to the containers.
-* **Intended audience:** Technical people inside and outside of the software development team; including software architects, developers and operations/support staff.
-* **Artifacts:** Visio or Powerpoint file, Github Report Readme.md
+* **Intended audience:** Technical people inside and outside of the software development team; including software architects, developers and operations/support staff. **To be created before software development starts.**
+* **Artifacts:** Visio or Powerpoint file, Github Repo Readme.md
 * **Notes:** This diagram says nothing about deployment scenarios, clustering, replication, failover, etc.
 
 ## Level 3: Component diagram
@@ -63,8 +63,8 @@ container is made up of a number of components, what each of those components ar
 * **Scope:** A single container.
 * **Primary elements:** Components within the container in scope. 
 * **Supporting elements:** Containers (within the software system in scope) plus people and software systems directly connected to the components.
-* **Intended audience:** Software architects and developers.
-* **Artifacts:** Visio or Powerpoint file, Github Report Readme.md
+* **Intended audience:** Software architects and developers. **To be created before software development starts.**
+* **Artifacts:** Visio or Powerpoint file, Github Repo Readme.md
 
 ## Level 4: Code
 Finally, if you really want or need to, you can zoom into an individual component to show how that component is implemented. 
@@ -74,7 +74,7 @@ This is an optional level of detail and is often available on-demand from toolin
 
 * **Scope:** A single component.
 * **Primary elements:** Code elements (e.g. classes, interfaces, objects, functions, database tables, etc) within the component in scope.
-* **Intended audience:** Software architects and developers.
+* **Intended audience:** Software architects and developers. **To be created as part of the transition to support.**
 * **Artifacts:** Github Report Readme.md
 
 # Additional and Required Diagrams
@@ -86,7 +86,7 @@ A deployment diagram allows you to illustrate how containers in the static model
 
 * **Scope:** A single software system.
 * **Primary elements:** Deployment nodes and containers within the software system in scope.
-* **Intended audience:** Technical people inside and outside of the software development team; including software architects, developers and operations/support staff.
+* **Intended audience:** Technical people inside and outside of the software development team; including software architects, developers and devops staff. **To be created early on in the project to allow DevOps to provision cloud resources.**
 * **Artifacts:** Visio diagram, Github Report Readme.md
 
 # Notation
