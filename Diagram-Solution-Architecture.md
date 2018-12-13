@@ -36,7 +36,7 @@ landscape. The focus should be on people (actors, roles, personas, etc) and soft
 * **Scope:** A single software system.
 * **Primary elements:**  The software system in scope. 
 * **Supporting elements:** People and software systems directly connected to the software system in scope.
-* **Intended audience:** Everybody, both technical and non-technical people, inside and outside of the software development team. To be delivered as part of the initial project concept.
+* **Intended audience:** Everybody, both technical and non-technical people, inside and outside of the software development team. **To be delivered as part of the initial project concept.**
 * **Artifacts:** [DMC Solution Architeture Canvas](https://github.com/Dow/CloudNativeArchitecture/wiki/Solution-Architecture-Canvas), Github Repo Readme.md
 
 ## Level 2: Container diagram
