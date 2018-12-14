@@ -21,6 +21,7 @@ The software that is built for computer-based systems exhibit one of many archit
 The following table lists architectural styles that can be organized by their key focus area −
 **Category**
 **Architectural Design**
+
 **Description**
 Communication
 Message bus
