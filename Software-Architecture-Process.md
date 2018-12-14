@@ -54,7 +54,7 @@ There are four types of architecture from the viewpoint of an enterprise and col
 
 - **Information technology (IT) architecture** − Defines the hardware and software building blocks that make up the overall information system of the organization,
 
-**Architecture Design Process**
+## Architecture Design Process
 The architecture design process focuses on the decomposition of a system into different components and their interactions to satisfy functional and nonfunctional requirements. The key inputs to software architecture design are:
 - The requirements produced by the analysis tasks.
 - The hardware architecture (the software architect in turn provides requirements to the system architect, who configures the hardware architecture).
@@ -62,25 +62,30 @@ The architecture design process focuses on the decomposition of a system into di
 The result or output of the architecture design process is an **architectural description**. The basic architecture design process is composed of the following step:
 
 **Understand the Problem**
-This is the most crucial step because it affects the quality of the design that follows. Without a clear understanding of the problem, it is not possible to create an effective solution. In fact, many software projects and products are considered as unsuccessful because they did not actually solve a valid business problem or have a recognizable return on investment (ROI).
+- This is the most crucial step because it affects the quality of the design that follows. 
+- Without a clear understanding of the problem, it is not possible to create an effective solution. 
+- In fact, many software projects and products are considered as unsuccessful because they did not actually solve a valid business problem or have a recognizable return on investment (ROI).
 
 **Identify Design Elements and their Relationships**
-In this phase, build a baseline for defining the boundaries and context of the system. Decomposition of the system into its main components is based on the functional requirements. The decomposition can be modeled by using a design structure matrix (DSM), which shows the dependencies between design elements without specifying the granularity of the elements.
-In this step, the first validation of the architecture is done by describing a number of system instances and this step is referred as functionality based architectural design.
-![](direct.jpg)
+- In this phase, build a baseline for defining the boundaries and context of the system. 
+- Decomposition of the system into its main components is based on the functional requirements. The decomposition can be modeled by using a design structure matrix (DSM), which shows the dependencies between design elements without specifying the granularity of the elements.
+- In this step, the first validation of the architecture is done by describing a number of system instances and this step is referred as functionality based architectural design.
+
 
 **Evaluate the Architecture Design**
-Each quality attribute is given an estimate, so in order to gather qualitative measures or quantitative data, the design is evaluated. It involves evaluating the architecture for conformance to architectural quality attributes requirements.
-If all the estimated quality attributes are as per the required standard, the architectural design process is finished. If not, then the third phase of software architecture design is entered: architecture transformation. However, if the observed quality attribute does not meet its requirements, then a new design must be created.
+- Each quality attribute is given an estimate, so in order to gather qualitative measures or quantitative data, the design is evaluated. 
+- It involves evaluating the architecture for conformance to architectural quality attributes requirements.
+- If all the estimated quality attributes are as per the required standard, the architectural design process is finished. 
+- If not, then the third phase of software architecture design is entered: architecture transformation. However, if the observed quality attribute does not meet its requirements, then a new design must be created.
 
 **Transform the Architecture Design**
-This step is performed after an evaluation of the architectural design. The architectural design must be changed until it completely satisfies the quality attribute requirements. It is concerned with selecting design solutions to improve the quality attributes while preserving the domain functionality.
+- This step is performed after an evaluation of the architectural design. The architectural design must be changed until it completely satisfies the quality attribute requirements.
+- It is concerned with selecting design solutions to improve the quality attributes while preserving the domain functionality.
+- A design is transformed by applying design operators, styles, or patterns. For transformation, take the existing design and apply design operator such as decomposition, replication, compression, abstraction, and resource sharing.
+- The design is again evaluated and the same process is repeated multiple times if necessary and even performed recursively.
+- The transformations (i.e. quality attribute optimizing solutions) generally improve one or some quality attributes while they affect others negatively
 
-Further, a design is transformed by applying design operators, styles, or patterns. For transformation, take the existing design and apply design operator such as decomposition, replication, compression, abstraction, and resource sharing.
-
-Moreover, the design is again evaluated and the same process is repeated multiple times if necessary and even performed recursively. The transformations (i.e. quality attribute optimizing solutions) generally improve one or some quality attributes while they affect others negatively.
-
-**Key Architecture Principles**
+## Key Architecture Principles
 Following are the key principles to be considered while designing an architecture:
 
 **Build to Change Instead of Building to Last**
@@ -96,7 +101,7 @@ Identify and understand key engineering decisions and areas where mistakes are m
 **Use an Incremental and Iterative Approach**
 Start with baseline architecture and then evolve candidate architectures by iterative testing to improve the architecture. Iteratively add details to the design over multiple passes to get the big or right picture and then focus on the details.
 
-**Key Design Principles**
+## Key Design Principles
 Following are the design principles to be considered for minimizing cost, maintenance requirements, and maximizing extendibility, usability of architecture −
 
 **Separation of Concerns**
