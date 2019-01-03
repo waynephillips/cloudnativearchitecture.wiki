@@ -150,7 +150,7 @@ The following pattern (but not limited) implements IoC principle.
 
 ![](http://www.tutorialsteacher.com/Content/images/ioc/ioc-patterns.png)
 
-Let's use Factory pattern to implement IoC in the above example as the first step towards attaining loosely coupled classes.
+Let's use the Factory pattern to implement IoC in the above example as the first step towards attaining loosely coupled classes.
 
 First, create a simple Factory class which returns an object of DataAccess class as shown below.
 
@@ -333,7 +333,7 @@ Example: DIP Implementation
 
 Advantages of implementing DIP in the above example is that CustomerBusinessLogic and CustomerDataAccess classes are loosely coupled classes because CustomerBusinessLogic does not depend on concrete DataAccess class, instead it includes reference of ICustomerDataAccess interface. So now, we can easily use another class which implements ICustomerDataAccess with different implementation.
 
-Still, we have not achieved fully loosely coupled classes because CustomerBusinessLogic class includes Factory class to get the reference of ICustomerDataAccess. This is where Dependency Injection pattern helps us. In the next chapter, we will learn how to use DI and Strategy pattern using the above example.
+Still, we have not achieved fully loosely coupled classes because CustomerBusinessLogic class includes Factory class to get the reference of ICustomerDataAccess. This is where Dependency Injection pattern helps us. In the next section, we will learn how to use DI and Strategy pattern using the above example.
 
 ## Dependency Injection
 
@@ -413,7 +413,7 @@ The following figure illustrates the DI pattern implementation for the above exa
 
 As you see, CustomerService class becomes injector class which sets an object of service class (CustomerDataAccess) to the client class (CustomerBusinessLogic) either through constructor, property, or method to achieve loose coupling. Let's explore each of these options.
 
-Constructor Injection
+_Constructor Injection_
 As mentioned before, when we provide dependency through the constructor then it's constructor injection.
 
 Consider the following example where we have implemented DI using constructor.
@@ -476,7 +476,7 @@ Example: Inject Dependency
 
 As you can see in the above example, CustomerService class creates and injects CustomerDataAccess object into CustomerBusinessLogic class. Thus, CustomerBusinessLogic class need not create an object of CustomerDataAccess using new keyword or using factory class. The calling class (CustomerService) creates and sets appropriate DataAccess class to the CustomerBusinessLogic class. This way CustomerBusinessLogic and CustomerDataAccess class become more loosely coupled classes.
 
-Property Injection
+_Property Injection_
 In the property injection, dependency is provided through public property. Consider the following example.
 
 Example: Property Injection
@@ -511,7 +511,7 @@ Example: Property Injection
 
 As you can see above, the CustomerBusinessLogic class includes public property named DataAccess where you set an instance of a class that has implanted ICustomerDataAccess. So, CustomerService class creates and sets CustomerDataAccess class using this public property.
 
-Method Injection
+_Method Injection_
 In the method injection, dependencies are provided through methods. This method can be a class method or interface method.
 
 The following example demonstrates method injection using interface based method.
@@ -1003,7 +1003,6 @@ Unity also injects primitive type parameter in the constructor. Consider the fol
 	} 
 Use InjectionConstructor class to configure constructor's parameters values. Pass an object of InjectionConstructor class in the RegisterType() method to specify a multiple parameters values.
 
-Note : InjectionConstructor is derived from InjectionMember Class. The InjectionMember is an abstract class which can be used to configure injection type. There are three subclasses of InjectionMember: InjectionConstruction to configure construction injection, InjectionProperty to configure property injection and InjectionMethod to configure method injection.
 
 	var container = new UnityContainer();
 	            
@@ -1016,7 +1015,6 @@ Output:
 
 
 ### Unity Container: Property Injection
-In the previous chapter, we learned about constructor injection. Here, we will learn about property injection using unity container.
 
 Property injection is a type of dependency injection where dependencies are provided through properties. 
 
@@ -1143,7 +1141,7 @@ Output:
 _Run-time Configuration_
 Unity container allows us to configure a property injection with RegisterType() method if a method is not marked with [Dependency](#) attribute. Pass an object of InjectionProperty class in the RegisterType() method to specify a property name and parameter value.
 
-Note : InjectionProperty is derived from InjectionMember Class. The InjectionMember is an abstract class which can be used to configure injection type. There are three subclasses of InjectionMembers: InjectionConstruction to configure construction injection, InjectionProperty to configure property injection and InjectionMethod to configure method injection.
+
 	var container = new UnityContainer();
 	            
 	//run-time configuration
@@ -1219,9 +1217,10 @@ As you can see in the above sample classes, the Driver class includes method Use
 
 Method injection in unity can be implemented in two ways:
 
-Using [InjectionMethod](#) attribute
-Run-time configuration
-[InjectionMethod](#) Attribute
+1. Using [InjectionMethod](#) attribute
+2. Run-time configuration
+
+_[InjectionMethod](#) Attribute_
 For the method injection, we need to tell the unity container which method should be used for dependency injection. So, we need to decorate a method with the [InjectionMethod](#) attribute as shown in the following Driver class.
 
 Example: Method Injection
@@ -1256,7 +1255,7 @@ Output:
 _Run-time Configuration_
 Unity container allows us to configure method injection with RegisterType() method if a method is not marked with [InjectionMethod](#) attribute. Pass an object of InjectionMethod class in the RegisterType() method to specify a method name and parameter value.
 
-Note : InjectionMethod is derived from InjectionMember Class. The InjectionMember is an abstract class which can be used to configure injection type. There are three subclasses of InjectionMembers: InjectionConstruction to configure construction injection, InjectionProperty to configure property injection and InjectionMethod to configure method injection.
+
 	var container = new UnityContainer();
 	            
 	//run-time configuration
