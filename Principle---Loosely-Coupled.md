@@ -1,4 +1,4 @@
-# Loose Coupling
+# Loose Coupling using Inversion of Control
 
 [http://www.tutorialsteacher.com/ioc/introduction](http://www.tutorialsteacher.com/ioc/introduction)
 
