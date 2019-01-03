@@ -1,3 +1,15 @@
+### Unity Container by Microsoft
+
+The Unity Container (Unity) is a lightweight, extensible dependency injection container. It facilitates building loosely coupled applications and provides developers with the following advantages:
+
+* Simplified object creation, especially for hierarchical object structures and dependencies
+* Abstraction of requirements; this allows developers to specify dependencies at run time or in configuration and simplify management of crosscutting concerns
+* Increased flexibility by deferring component configuration to the container
+* Service location capability; this allows clients to store or cache the container
+* Instance and type interception
+* Registration by convention
+
+https://github.com/unitycontainer/unity
 
 ### Spring.NET
 Spring.NET is one of the popular open source frameworks for Dependency Injection. Spring.NET supports .NET 4.0, .NET Client Profile 3.5 and 4.0, Silverlight 4.0 and 5.0, and Windows Phone 7.0 and 7.1.
