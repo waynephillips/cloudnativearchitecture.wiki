@@ -25,20 +25,23 @@
 * [Event Driven Design][Event Driven Design]
 * [Mesh App and Service Design](https://github.com/ChicagoDMC/CloudNativeArchitecture/wiki/Mesh-app-and-service-architecture-(MASA))
 
-# 4. Cloud Platforms
+# 4. Cloud Native Architecture Principles
+* [Loose Coupling through IoC](https://github.com/Dow/CloudNativeArchitecture/wiki/Principle---Loosely-Coupled)
+
+# 5. Cloud Platforms
 * Dow Cloud Native Zone
 * [Azure Cloud Services](https://github.com/ChicagoDMC/CloudNativeArchitecture/wiki/Azure-Cloud-Platform)
 * [SAP Cloud Services](https://github.com/ChicagoDMC/CloudNativeArchitecture/wiki/SAP-Cloud-Platform)
 * [Google Cloud Services](https://github.com/ChicagoDMC/CloudNativeArchitecture/wiki/Google-Cloud-Platform)
-# 5. Frameworks
+# 6. Frameworks
 * [Dependency Injection Frameworks](https://github.com/ChicagoDMC/CloudNativeArchitecture/wiki/Dependency-Injection-Frameworks)
 * [Event Driven Framework](https://github.com/ChicagoDMC/CloudNativeArchitecture/wiki/Event-Driven-Framework)
-# 6. DevOps
+# 7. DevOps
 * [Devops Tools](https://github.com/ChicagoDMC/development/wiki/DevOps)
-# 7. Dow Standards
+# 8. Dow Standards
 * [PII - TBD][home]
 * [Mobile - TBD][home]
-# 8. Other
+# 9. Other
 * [Further Reading][References]
 * [Choosing a Tech Stack][Choosing a Tech Stack]
 * [Low Code Development][Low Code Development]
