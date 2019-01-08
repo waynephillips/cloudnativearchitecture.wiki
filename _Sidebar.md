@@ -10,7 +10,6 @@
 * [Overview](https://github.com/ChicagoDMC/CloudNativeArchitecture/wiki/Software-Architecture-Defined)
 * [Solution Design Principles][Software Design Principles]
 * [Microservices Design](https://github.com/Dow/CloudNativeArchitecture/wiki/Microservices-Architecture)
-
 * [Diagramming](https://github.com/Dow/CloudNativeArchitecture/wiki/Diagram-Solution-Architecture)
 * [Solution Architecture Canvas](https://github.com/ChicagoDMC/CloudNativeArchitecture/wiki/Solution-Architecture-Canvas)
 
@@ -20,9 +19,6 @@
 * [Microservices Design Pattern](https://github.com/ChicagoDMC/CloudNativeArchitecture/wiki/Microservices-Design-Pattern)
 * [Dependency Injection Pattern](https://github.com/ChicagoDMC/CloudNativeArchitecture/wiki/Dependency-Injection-Pattern)
 * [Event Driven Design][Event Driven Design]
-* [Mesh App and Service Design](https://github.com/ChicagoDMC/CloudNativeArchitecture/wiki/Mesh-app-and-service-architecture-(MASA))
-
-# 4. Cloud Native Architecture Principles
 * [Loose Coupling through IoC](https://github.com/Dow/CloudNativeArchitecture/wiki/Principle---Loosely-Coupled)
 
 # 5. Cloud Platforms
@@ -45,6 +41,7 @@
 * [Event Storming][Event Storming]
 * [Mobile Strategy][Mobile Strategy]
 * [Conversational UI][Conversational UI]
+* [Mesh App and Service Design](https://github.com/ChicagoDMC/CloudNativeArchitecture/wiki/Mesh-app-and-service-architecture-(MASA))
 * [Low Code Development][Low Code Development]
 * [Gartner LIFESPAR](https://github.com/ChicagoDMC/CloudNativeArchitecture/wiki/Gartner-LIFESPAR)
 * [SAP Mobile HCPMS](https://github.com/ChicagoDMC/CloudNativeArchitecture/wiki/SAP-Mobile-Strategy-with-HCPMS)
