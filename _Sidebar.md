@@ -10,8 +10,8 @@
 * [Overview](https://github.com/ChicagoDMC/CloudNativeArchitecture/wiki/Software-Architecture-Defined)
 * [Solution Design Principles][Software Design Principles]
 * [Microservices Design](https://github.com/Dow/CloudNativeArchitecture/wiki/Microservices-Architecture)
-* [Diagramming](https://github.com/Dow/CloudNativeArchitecture/wiki/Diagram-Solution-Architecture)
-* [Solution Architecture Canvas](https://github.com/ChicagoDMC/CloudNativeArchitecture/wiki/Solution-Architecture-Canvas)
+* [Document Architecture](https://github.com/Dow/CloudNativeArchitecture/wiki/Diagram-Solution-Architecture)
+
 
 # 3. Design Patterns
 * [Overview][Design Patterns]
@@ -41,6 +41,7 @@
 * [Event Storming][Event Storming]
 * [Mobile Strategy][Mobile Strategy]
 * [Conversational UI][Conversational UI]
+* [Solution Architecture Canvas](https://github.com/ChicagoDMC/CloudNativeArchitecture/wiki/Solution-Architecture-Canvas)
 * [Mesh App and Service Design](https://github.com/ChicagoDMC/CloudNativeArchitecture/wiki/Mesh-app-and-service-architecture-(MASA))
 * [Low Code Development][Low Code Development]
 * [Gartner LIFESPAR](https://github.com/ChicagoDMC/CloudNativeArchitecture/wiki/Gartner-LIFESPAR)
