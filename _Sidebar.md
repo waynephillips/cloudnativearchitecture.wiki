@@ -10,10 +10,7 @@
 * [Overview](https://github.com/ChicagoDMC/CloudNativeArchitecture/wiki/Software-Architecture-Defined)
 * [Solution Design Principles][Software Design Principles]
 * [Microservices Design](https://github.com/Dow/CloudNativeArchitecture/wiki/Microservices-Architecture)
-* [Domain Driven Design][Domain Driven Design]
-* [Event Storming][Event Storming]
-* [Mobile Strategy][Mobile Strategy]
-* [Conversational UI][Conversational UI]
+
 * [Diagramming](https://github.com/Dow/CloudNativeArchitecture/wiki/Diagram-Solution-Architecture)
 * [Solution Architecture Canvas](https://github.com/ChicagoDMC/CloudNativeArchitecture/wiki/Solution-Architecture-Canvas)
 
@@ -44,6 +41,10 @@
 # 9. Other
 * [Further Reading][References]
 * [Choosing a Tech Stack][Choosing a Tech Stack]
+* [Domain Driven Design][Domain Driven Design]
+* [Event Storming][Event Storming]
+* [Mobile Strategy][Mobile Strategy]
+* [Conversational UI][Conversational UI]
 * [Low Code Development][Low Code Development]
 * [Gartner LIFESPAR](https://github.com/ChicagoDMC/CloudNativeArchitecture/wiki/Gartner-LIFESPAR)
 * [SAP Mobile HCPMS](https://github.com/ChicagoDMC/CloudNativeArchitecture/wiki/SAP-Mobile-Strategy-with-HCPMS)
