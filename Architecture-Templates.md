@@ -5,3 +5,6 @@
 
 [SAP Icons, Diagrams and Templates](https://github.com/Dow/CloudNativeArchitecture/blob/master/docs/SAP-Cloud-Platform_official-solution-diagrams-and-icons_v06.pptx)
 - Useful document to help diagram solutions involving SAP technologies
+
+[Visio Stencils](https://github.com/Dow/CloudNativeArchitecture/tree/master/docs/Visio%20Stencils)
+- Folder contains main useful visio stencils to help diagram the solution architecture and design.
