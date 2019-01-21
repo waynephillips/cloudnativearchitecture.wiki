@@ -11,6 +11,7 @@
 * [Solution Design Principles][Software Design Principles]
 * [Microservices Design](https://github.com/Dow/CloudNativeArchitecture/wiki/Microservices-Architecture)
 * [Document Architecture](https://github.com/Dow/CloudNativeArchitecture/wiki/Diagram-Solution-Architecture)
+* [Architecture Templates](https://github.com/Dow/CloudNativeArchitecture/wiki/Architecture-Templates)
 
 
 # 3. Design Patterns
