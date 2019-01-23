@@ -1,6 +1,6 @@
 
 
-[Solution Architecture Canvas](https://github.com/Dow/CloudNativeArchitecture/blob/master/docs/CDMC%20Solution%20Architecture%20Canvas%20v5%20-%20Final.pptx)
+[Solution Architecture Canvas](https://github.com/Dow/CloudNativeArchitecture/blob/master/docs/CDMC%20Solution%20Architecture%20Canvas%20v6%20-%20Final.pptx)
 - This document (1 page slide) is mandatory for all DMC projects. It must be reviewed and approved by the DMC Tech Architecture group.
 
 [SAP Icons, Diagrams and Templates](https://github.com/Dow/CloudNativeArchitecture/blob/master/docs/SAP-Cloud-Platform_official-solution-diagrams-and-icons_v06.pptx)
