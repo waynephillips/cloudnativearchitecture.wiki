@@ -43,7 +43,6 @@
 * [Mobile Strategy][Mobile Strategy]
 * [Conversational UI][Conversational UI]
 * [Solution Architecture Canvas](https://github.com/ChicagoDMC/CloudNativeArchitecture/wiki/Solution-Architecture-Canvas)
-* [Mesh App and Service Design](https://github.com/ChicagoDMC/CloudNativeArchitecture/wiki/Mesh-app-and-service-architecture-(MASA))
 * [Low Code Development][Low Code Development]
 * [Gartner LIFESPAR](https://github.com/ChicagoDMC/CloudNativeArchitecture/wiki/Gartner-LIFESPAR)
 * [SAP Mobile HCPMS](https://github.com/ChicagoDMC/CloudNativeArchitecture/wiki/SAP-Mobile-Strategy-with-HCPMS)
