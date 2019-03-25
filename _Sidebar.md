@@ -32,7 +32,6 @@
 * [Choosing a Tech Stack][Choosing a Tech Stack]
 * [Domain Driven Design][Domain Driven Design]
 * [Event Storming][Event Storming]
-* [Mobile Strategy][Mobile Strategy]
 * [Conversational UI][Conversational UI]
 * [Solution Architecture Canvas](https://github.com/waynephillips/cloudnativearchitecture/wiki/Solution-Architecture-Canvas)
 * [Low Code Development][Low Code Development]
