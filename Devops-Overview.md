@@ -3,7 +3,7 @@
 ## Introduction
 This page provides a high-level overview of the software development process, security and DevOps concepts used for new projects in the global Digital Marketplace Center.
 
-For more information on the actual implementation of the different items described in this document, visit [Starting a New Project](https://github.com/Dow/development/wiki/Starting-a-New-Project).
+For more information on the actual implementation of the different items described in this document, visit [Starting a New Project](https://github.com/waynephillips/cloud-native-development/wiki/Starting-a-New-Project).
 
 ## Roles
 The following list summarizes the different teams and roles that occur in this document:
@@ -36,7 +36,7 @@ The following list summarizes the different teams and roles that occur in this d
     - Handles production support in general
 
 ## Project Workflow
-![Software Development Phases](images/devops-overview/software-dev-phases.png)
+![Software Development Phases](https://github.com/waynephillips/cloud-native-development/images/devops-overview/software-dev-phases.png)
 ### Business requirements
 - AS defines product requirements with business partner
 
@@ -65,7 +65,7 @@ It is important that you start with the above items as early as possible, as mos
 
 ### Development Phase
 The software development process is described in the following diagram:
-![Software Development Cycle](images/devops-overview/software-dev-cycle.png)
+![Software Development Cycle](https://github.com/waynephillips/cloud-native-development/images/devops-overview/software-dev-cycle.png)
 
 ### Production Support
 Primarily handled by TCS Support team
@@ -85,7 +85,7 @@ Continuous delivery (CD) is a series of practices designed to ensure that code c
 
 ### DevOps - People
 People are the first and most important piece in a DevOps ecosystem. The following chart shows the teams directly involved in the 1DMC DevOps with their responsibilities and relationships from a DevOps standpoint:
-![DevOps People](images/devops-overview/devops-people.PNG)
+![DevOps People](https://github.com/waynephillips/cloud-native-development/images/devops-overview/devops-people.PNG)
 Development teams are empowered to provision and configure complete cloud infrastructures using infrastructure as code. They leverage the shared tools designed and primarily developed by the DMC Platform team to continuously deliver code and infrastructure updates to the end customer.
 
 It is the development team that sets up new projects (typically in Sprint 0) including infrastructure and pipeline configurations. The Platform team provides guidance to development teams around Continuous Delivery, cloud configurations and DevOps in general whenever necessary.
