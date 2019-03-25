@@ -24,7 +24,7 @@ Bots use pattern matching to classify the text and produce a suitable response f
 
 A simple pattern matching example:
 
-![pattern matching example](https://github.com/ChicagoDMC/CloudNativeArchitecture/blob/master/images/codingchatbot.png)
+![pattern matching example](https://github.com/waynephillips/cloudnativearchitecture/blob/master/images/codingchatbot.png)
 
 The machine then gives and output:
 
@@ -66,7 +66,7 @@ With the help of equation, word matches are found for given some sample sentence
 ## Artificial Neural Networks
 Neural Networks are a way of calculating the output from the input using weighted connections which are calculated from repeated iterations while training the data. Each step through the training data amends the weights resulting in the output with accuracy.
 
-![neural network diagram](https://github.com/ChicagoDMC/CloudNativeArchitecture/blob/master/images/Neural-networks-chatbots.png)
+![neural network diagram](https://github.com/waynephillips/cloudnativearchitecture/blob/master/images/Neural-networks-chatbots.png)
 
 As discussed earlier here also, each sentence is broken down into different words and each word then is used as input for the neural networks. The weighted connections are then calculated by different iterations through the training data thousands of times. Each time improving the weights to making it accurate. The trained data of neural network is a comparable algorithm more and less code. When there is a comparably small sample, where the training sentences have 200 different words and 20 classes, then that would be a matrix of 200×20. But this matrix size increases by n times more gradually and can cause a huge number of errors. In this kind of situations, processing speed should be considerably high.
 
@@ -92,7 +92,7 @@ There are NLP services and applications programming interfaces that are used to 
 
 ## Pulling it all together
 
-![chatbot architecture diagram](https://github.com/ChicagoDMC/CloudNativeArchitecture/blob/master/images/chatbotarchitecturediagram.png)
+![chatbot architecture diagram](https://github.com/waynephillips/cloudnativearchitecture/blob/master/images/chatbotarchitecturediagram.png)
 
 References:
 https://towardsdatascience.com/architecture-overview-of-a-conversational-ai-chat-bot-4ef3dfefd52e
