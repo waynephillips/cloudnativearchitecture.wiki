@@ -61,7 +61,7 @@
 
 [Devops]:https://github.com/waynephillips/cloudnativearchitecture/wiki/DevOps
 
-[Domain Driven Design]:https://github.com/waynephillips/cloudnativearchitecture/Domain-Driven-Design
+[Domain Driven Design]:https://github.com/waynephillips/cloudnativearchitecture/wiki/Domain-Driven-Design
 
 [Event Driven Design]:https://github.com/waynephillips/cloudnativearchitecture/wiki/Event-Driven-Design
 
