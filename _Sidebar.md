@@ -22,11 +22,6 @@
 * [Event Driven Design][Event Driven Design]
 * [Loose Coupling through IoC](https://github.com/waynephillips/cloudnativearchitecture/wiki/Principle---Loosely-Coupled)
 
-# 5. Cloud Platforms
-* Dow Cloud Native Zone
-* [Azure Cloud Services](https://github.com/waynephillips/cloudnativearchitecture/wiki/Azure-Cloud-Platform)
-* [SAP Cloud Services](https://github.com/waynephillips/cloudnativearchitecture/wiki/SAP-Cloud-Platform)
-* [Google Cloud Services](https://github.com/waynephillips/cloudnativearchitecture/wiki/Google-Cloud-Platform)
 # 6. Frameworks
 * [Dependency Injection Frameworks](https://github.com/waynephillips/cloudnativearchitecture/wiki/Dependency-Injection-Frameworks)
 * [Event Driven Framework](https://github.com/waynephillips/cloudnativearchitecture/wiki/Event-Driven-Framework)
